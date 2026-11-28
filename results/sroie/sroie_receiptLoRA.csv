@@ -1,0 +1,81 @@
+file,raw,sec,merchant,date,total
+448,"{""merchant"": ""MR. D.I.Y. (M) SDN BHD"", ""date"": ""27-04-18"", ""total"": ""RM 38.00""}",9.127193927764893,MR. D.I.Y. (M) SDN BHD,27-04-18,RM 38.00
+486,"{""merchant"": ""SANYU STATIONERY SHOP"", ""date"": ""20/10/2017"", ""total"": ""8.70""}",7.6956071853637695,SANYU STATIONERY SHOP,20/10/2017,8.70
+215,"{""merchant"": ""SINNATHAMBY HOLDINGS SDN. BHD."", ""date"": ""06/02/2018"", ""total"": ""109.70""}",9.667226552963257,SINNATHAMBY HOLDINGS SDN. BHD.,06/02/2018,109.70
+212,"{""merchant"": ""ADVANCO COMPANY"", ""date"": ""17/01/2018 8.09.53"", ""total"": ""29.00""}",7.992558002471924,ADVANCO COMPANY,17/01/2018 8.09.53,29.00
+481,"{""merchant"": ""SANYU STATIONERY SHOP"", ""date"": ""31/10/2017"", ""total"": ""3.90""}",7.800287485122681,SANYU STATIONERY SHOP,31/10/2017,3.90
+503,"{""merchant"": ""SANYU STATIONERY SHOP"", ""date"": ""04/12/2017"", ""total"": ""3.90""}",7.990818023681641,SANYU STATIONERY SHOP,04/12/2017,3.90
+163,"{""merchant"": ""99 SPEED MART S/B"", ""date"": ""17-02-18"", ""total"": ""108.50""}",9.274932622909546,99 SPEED MART S/B,17-02-18,108.50
+077,"{""merchant"": ""Banh Mi CafE"", ""date"": ""29-10-2017"", ""total"": ""23.25""}",8.967578172683716,Banh Mi CafE,29-10-2017,23.25
+528,"{""merchant"": ""DE LUXE CIRCLE FRESH MART SDN BHD"", ""date"": ""02/06/18"", ""total"": ""25.85""}",9.546826601028442,DE LUXE CIRCLE FRESH MART SDN BHD,02/06/18,25.85
+145,"{""merchant"": ""Gerbang Alaf Restaurants Sdn Bhd"", ""date"": ""10/03/2018"", ""total"": ""8.50""}",9.055307149887085,Gerbang Alaf Restaurants Sdn Bhd,10/03/2018,8.50
+265,"{""merchant"": ""Broadview Marketing Sdn Bhd"", ""date"": ""15/05/2017"", ""total"": ""4.70""}",7.953352689743042,Broadview Marketing Sdn Bhd,15/05/2017,4.70
+031,"{""merchant"": ""AEON CO. (M) BHD"", ""date"": ""06/03/2018"", ""total"": ""75.00""}",9.294976949691772,AEON CO. (M) BHD,06/03/2018,75.00
+055,"{""merchant"": ""UNIHAKKA INTERNATIONAL SDN BHD"", ""date"": ""19 Mar 2018"", ""total"": ""$8.20""}",9.20702600479126,UNIHAKKA INTERNATIONAL SDN BHD,19 Mar 2018,$8.20
+090,"{""merchant"": ""TRI SHAAS SDN BHD"", ""date"": ""13/03/2017"", ""total"": ""5.00""}",9.325106620788574,TRI SHAAS SDN BHD,13/03/2017,5.00
+558,"{""merchant"": ""RESTORAN WAN SHENG"", ""date"": ""18-06-2018"", ""total"": ""6.50""}",9.19686508178711,RESTORAN WAN SHENG,18-06-2018,6.50
+076,"{""merchant"": ""LIAN HING STATIONERY SDN BHD"", ""date"": ""27/03/2018"", ""total"": ""12.00""}",6.038466453552246,LIAN HING STATIONERY SDN BHD,27/03/2018,12.00
+002,"{""merchant"": ""MR D.I.Y. (JOHOR) SDN BHD"", ""date"": ""12-01-19"", ""total"": ""RM 33.90""}",5.80962610244751,MR D.I.Y. (JOHOR) SDN BHD,12-01-19,RM 33.90
+369,"{""merchant"": ""GARDENIA BAKERIES (KL) SDN BHD"", ""date"": ""14/10/2017"", ""total"": ""33.80""}",7.858872652053833,GARDENIA BAKERIES (KL) SDN BHD,14/10/2017,33.80
+396,"{""merchant"": ""FOUR QUARTERS SDN BHD"", ""date"": ""06/07/16"", ""total"": ""43.90""}",9.093232154846191,FOUR QUARTERS SDN BHD,06/07/16,43.90
+286,"{""merchant"": ""UNIHAKKA INTERNATIONAL SDN BHD"", ""date"": ""10 Apr 2018"", ""total"": ""$7.60""}",9.033392667770386,UNIHAKKA INTERNATIONAL SDN BHD,10 Apr 2018,$7.60
+131,"{""merchant"": ""RESTORAN IBRAHIM MAJU SB"", ""date"": ""19/03/2018"", ""total"": ""5.30""}",8.040138959884644,RESTORAN IBRAHIM MAJU SB,19/03/2018,5.30
+148,"{""merchant"": ""Gerbang Alaf Restaurants Sdn Bhd"", ""date"": ""18/03/2018"", ""total"": ""13.10""}",7.138072490692139,Gerbang Alaf Restaurants Sdn Bhd,18/03/2018,13.10
+049,"{""merchant"": ""PERNIAGAAN ZHENG HUI"", ""date"": ""15/03/2018"", ""total"": ""8.00""}",9.528731107711792,PERNIAGAAN ZHENG HUI,15/03/2018,8.00
+622,"{""merchant"": ""ONE ONE THREE SEAFOOD RESTAURANT SDN BHD"", ""date"": ""20-06-2018"", ""total"": ""38.00""}",9.875457048416138,ONE ONE THREE SEAFOOD RESTAURANT SDN BHD,20-06-2018,38.00
+438,"{""merchant"": ""UNIHAKKA INTERNATIONAL SDN BHD"", ""date"": ""24 May 2018 18:29"", ""total"": ""$8.40""}",9.615998983383179,UNIHAKKA INTERNATIONAL SDN BHD,24 May 2018 18:29,$8.40
+110,"{""merchant"": ""LIM SENG THO HARDWARE TRADING"", ""date"": ""29/12/2017"", ""total"": ""6.00""}",9.338399171829224,LIM SENG THO HARDWARE TRADING,29/12/2017,6.00
+257,"{""merchant"": ""AMANO MALAYSIA SDN BHD"", ""date"": ""30/04/2017"", ""total"": ""RM3.00""}",6.362879753112793,AMANO MALAYSIA SDN BHD,30/04/2017,RM3.00
+579,"{""merchant"": ""MR. D.I.Y. (KUCHAI) SDN BHD"", ""date"": ""11-06-18"", ""total"": ""RM 11.25""}",9.897090911865234,MR. D.I.Y. (KUCHAI) SDN BHD,11-06-18,RM 11.25
+621,"{""merchant"": ""ONE ONE THREE SEAFOOD RESTAURANT SDN BHD"", ""date"": ""15-06-2018"", ""total"": ""148.50""}",9.987043619155884,ONE ONE THREE SEAFOOD RESTAURANT SDN BHD,15-06-2018,148.50
+256,"{""merchant"": ""BILLION SIX ENTERPRISE"", ""date"": ""04/05/2017"", ""total"": ""12.00""}",7.607533693313599,BILLION SIX ENTERPRISE,04/05/2017,12.00
+334,"{""merchant"": ""GARDENIA BAKERIES (KL) SDN BHD"", ""date"": ""25/08/2017"", ""total"": ""36.36""}",8.054301500320435,GARDENIA BAKERIES (KL) SDN BHD,25/08/2017,36.36
+261,"{""merchant"": ""BEMED (SP) SDN. BHD."", ""date"": ""14/May/2017"", ""total"": ""191.20""}",9.61611008644104,BEMED (SP) SDN. BHD.,14/May/2017,191.20
+184,"{""merchant"": ""SLF CASH & CARRY"", ""date"": ""02/02/2018"", ""total"": ""48.00""}",9.156503915786743,SLF CASH & CARRY,02/02/2018,48.00
+463,"{""merchant"": ""OLD TOWN WHITE COFFEE"", ""date"": ""05 May 18"", ""total"": ""28.49""}",8.781376361846924,OLD TOWN WHITE COFFEE,05 May 18,28.49
+132,"{""merchant"": ""Farmasi Maluri S/B"", ""date"": ""02/03/18"", ""total"": ""79.35""}",7.6503636837005615,Farmasi Maluri S/B,02/03/18,79.35
+488,"{""merchant"": ""SANYU STATIONERY SHOP"", ""date"": ""06/09/2017"", ""total"": ""8.70""}",7.348778009414673,SANYU STATIONERY SHOP,06/09/2017,8.70
+335,"{""merchant"": ""GARDENIA BAKERIES (KL) SDN BHD"", ""date"": ""28/08/2017"", ""total"": ""41.44""}",7.815083265304565,GARDENIA BAKERIES (KL) SDN BHD,28/08/2017,41.44
+613,"{""merchant"": ""POPULAR BOOK CO. (M) SDN BHD"", ""date"": ""03/04/18"", ""total"": ""7.30""}",9.44748067855835,POPULAR BOOK CO. (M) SDN BHD,03/04/18,7.30
+181,"{""merchant"": ""BHPetrol Palekbang"", ""date"": ""24-03-2018"", ""total"": ""6.00""}",8.579192161560059,BHPetrol Palekbang,24-03-2018,6.00
+600,"{""merchant"": ""MEGAH RETAIL SDN BHD"", ""date"": ""09/05/2018"", ""total"": ""4.70""}",9.362971305847168,MEGAH RETAIL SDN BHD,09/05/2018,4.70
+352,"{""merchant"": ""GARDENIA BAKERIES (KL) SDN BHD"", ""date"": ""19/09/2017"", ""total"": ""22.58""}",7.4940783977508545,GARDENIA BAKERIES (KL) SDN BHD,19/09/2017,22.58
+039,"{""merchant"": ""BREWERY TAP"", ""date"": ""30/03/2018"", ""total"": ""189.75""}",8.221200466156006,BREWERY TAP,30/03/2018,189.75
+086,"{""merchant"": ""MR. D.I.Y. (KUCHAI) SDN BHD"", ""date"": ""08-03-17"", ""total"": ""RM 37.80""}",9.880646467208862,MR. D.I.Y. (KUCHAI) SDN BHD,08-03-17,RM 37.80
+609,"{""merchant"": ""KEDAI PAPAN YEW CHUAN"", ""date"": ""11/05/2018"", ""total"": ""68.90""}",9.440623044967651,KEDAI PAPAN YEW CHUAN,11/05/2018,68.90
+318,"{""merchant"": ""GHEE HIANG GH DISTRIBUTOR & MARKETING SDN BHD"", ""date"": ""13/04/2018"", ""total"": ""25.00""}",7.692492246627808,GHEE HIANG GH DISTRIBUTOR & MARKETING SDN BHD,13/04/2018,25.00
+208,"{""merchant"": ""MR. D.I.Y. (M) SDN BHD"", ""date"": ""24-03-18"", ""total"": ""RM 12.30""}",8.71214246749878,MR. D.I.Y. (M) SDN BHD,24-03-18,RM 12.30
+260,"{""merchant"": ""PERNIAGAAN RIANG RIA"", ""date"": ""10-05-2017"", ""total"": ""22.60""}",8.677101135253906,PERNIAGAAN RIANG RIA,10-05-2017,22.60
+393,"{""merchant"": ""Golden Arches Restaurants Sdn Bhd"", ""date"": ""24/07/2016"", ""total"": ""28.20""}",9.387934684753418,Golden Arches Restaurants Sdn Bhd,24/07/2016,28.20
+078,"{""merchant"": ""THAI DELICIOUS RESTAURANT"", ""date"": ""02/02/2017"", ""total"": ""92.80""}",9.406771898269653,THAI DELICIOUS RESTAURANT,02/02/2017,92.80
+367,"{""merchant"": ""GARDENIA BAKERIES (KL) SDN BHD"", ""date"": ""17/10/2017"", ""total"": ""110.46""}",7.868809223175049,GARDENIA BAKERIES (KL) SDN BHD,17/10/2017,110.46
+557,"{""merchant"": ""RESTORAN WAN SHENG"", ""date"": ""23-06-2018"", ""total"": ""4.60""}",8.90327525138855,RESTORAN WAN SHENG,23-06-2018,4.60
+281,"{""merchant"": ""DI HUAN YA RESTAURANT"", ""date"": ""07/04/2018"", ""total"": ""35.00""}",9.31523871421814,DI HUAN YA RESTAURANT,07/04/2018,35.00
+010,"{""merchant"": ""SAM SAM TRADING CO"", ""date"": ""29-12-2017"", ""total"": ""RM 14.10""}",9.172787427902222,SAM SAM TRADING CO,29-12-2017,RM 14.10
+259,"{""merchant"": ""99 SPEED MART S/B"", ""date"": ""05-05-17"", ""total"": ""42.35""}",8.652359247207642,99 SPEED MART S/B,05-05-17,42.35
+571,"{""merchant"": ""SUSHI MENTAI - MAHKOTA CHERAS"", ""date"": ""04-06-2018"", ""total"": ""68.00""}",10.03280782699585,SUSHI MENTAI - MAHKOTA CHERAS,04-06-2018,68.00
+311,"{""merchant"": ""AEON CO. (M) BHD"", ""date"": ""01/04/2018"", ""total"": ""119.77""}",9.527430057525635,AEON CO. (M) BHD,01/04/2018,119.77
+135,"{""merchant"": ""ASO ELECTRICAL TRADING SDN BHD"", ""date"": ""04/12/2017"", ""total"": ""99.00""}",9.370216608047485,ASO ELECTRICAL TRADING SDN BHD,04/12/2017,99.00
+624,"{""merchant"": ""GL HANDICRAFT & TAILORING"", ""date"": ""20/03/2018"", ""total"": ""102.00""}",7.3212738037109375,GL HANDICRAFT & TAILORING,20/03/2018,102.00
+210,"{""merchant"": ""KAISON FURNISHING SDN BHD"", ""date"": ""29-01-18"", ""total"": ""7,938.80""}",9.424734354019165,KAISON FURNISHING SDN BHD,29-01-18,"7,938.80"
+030,"{""merchant"": ""UNIHAKKA INTERNATIONAL SDN BHD"", ""date"": ""05 Mar 2018"", ""total"": ""$8.20""}",8.994829654693604,UNIHAKKA INTERNATIONAL SDN BHD,05 Mar 2018,$8.20
+580,"{""merchant"": ""MR. D.I.Y. (KUCHAI) SDN BHD"", ""date"": ""25-06-18"", ""total"": ""RM 17.45""}",9.82323956489563,MR. D.I.Y. (KUCHAI) SDN BHD,25-06-18,RM 17.45
+483,"{""merchant"": ""SANYU STATIONERY SHOP"", ""date"": ""07/11/2017"", ""total"": ""2.00""}",7.696752309799194,SANYU STATIONERY SHOP,07/11/2017,2.00
+192,"{""merchant"": ""MR. D.I.Y. (M) SDN BHD"", ""date"": ""28-03-18"", ""total"": ""RM 38.80""}",10.000914096832275,MR. D.I.Y. (M) SDN BHD,28-03-18,RM 38.80
+594,"{""merchant"": ""99 SPEED MART S/B"", ""date"": ""03-05-18"", ""total"": ""19.90""}",9.018303155899048,99 SPEED MART S/B,03-05-18,19.90
+589,"{""merchant"": ""MYNEWS RETAIL SB"", ""date"": ""29/06/2018"", ""total"": ""7.70""}",6.635901212692261,MYNEWS RETAIL SB,29/06/2018,7.70
+300,"{""merchant"": ""AEON CO. (M) BHD"", ""date"": ""18/04/2018"", ""total"": ""1.75""}",9.30778694152832,AEON CO. (M) BHD,18/04/2018,1.75
+056,"{""merchant"": ""UNIHAKKA INTERNATIONAL SDN BHD"", ""date"": ""21 Mar 2018"", ""total"": ""$8.70""}",9.087665557861328,UNIHAKKA INTERNATIONAL SDN BHD,21 Mar 2018,$8.70
+196,"{""merchant"": ""POPULAR BOOK CO. (M) SDN BHD"", ""date"": ""11/03/18"", ""total"": ""5.75""}",9.372490167617798,POPULAR BOOK CO. (M) SDN BHD,11/03/18,5.75
+536,"{""merchant"": ""UNIHAKKA INTERNATIONAL SDN BHD"", ""date"": ""18 Jun 2018"", ""total"": ""RM8.20""}",9.191271781921387,UNIHAKKA INTERNATIONAL SDN BHD,18 Jun 2018,RM8.20
+235,"{""merchant"": ""B & BEST RESTAURANT"", ""date"": ""10/02/2017"", ""total"": ""7.40""}",8.714765787124634,B & BEST RESTAURANT,10/02/2017,7.40
+272,"{""merchant"": ""Broadview Marketing Sdn Bhd"", ""date"": ""03/06/2017"", ""total"": ""18.00""}",8.430126905441284,Broadview Marketing Sdn Bhd,03/06/2017,18.00
+024,"{""merchant"": ""TED HENG STATIONERY & BOOKS"", ""date"": ""15/01/2018"", ""total"": ""55.10""}",9.299940347671509,TED HENG STATIONERY & BOOKS,15/01/2018,55.10
+082,"{""merchant"": ""HON HWA HARDWARE TRADING"", ""date"": ""08/02/2017"", ""total"": ""277.00""}",9.30741024017334,HON HWA HARDWARE TRADING,08/02/2017,277.00
+158,"{""merchant"": ""99 SPEED MART S/B"", ""date"": ""03-02-18"", ""total"": ""RM 3.70""}",9.032707929611206,99 SPEED MART S/B,03-02-18,RM 3.70
+544,"{""merchant"": ""RESTORAN DE COFFEE O"", ""date"": ""03/04/2018"", ""total"": ""11.60""}",8.628624200820923,RESTORAN DE COFFEE O,03/04/2018,11.60
+220,"{""merchant"": ""PRINT EXPERT SDN BHD"", ""date"": ""12/01/2018"", ""total"": ""4.25""}",8.472808837890625,PRINT EXPERT SDN BHD,12/01/2018,4.25
+591,"{""merchant"": ""JIMART@SP3 OGN GROUP SDN BHD"", ""date"": ""24/06/2018"", ""total"": ""52.40""}",8.316532135009766,JIMART@SP3 OGN GROUP SDN BHD,24/06/2018,52.40
+070,"{""merchant"": ""99 SPEED MART S/B"", ""date"": ""05-02-18"", ""total"": ""141.50""}",9.084113836288452,99 SPEED MART S/B,05-02-18,141.50
+456,"{""merchant"": ""ENW Hardware Centre (M) Sdn. Bhd."", ""date"": ""09/04/2018"", ""total"": ""51.00""}",8.12221622467041,ENW Hardware Centre (M) Sdn. Bhd.,09/04/2018,51.00
+513,"{""merchant"": ""AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD"", ""date"": ""10/05/2017"", ""total"": ""16.00""}",9.420620679855347,AIK HUAT HARDWARE ENTERPRISE (SETIA ALAM) SDN BHD,10/05/2017,16.00

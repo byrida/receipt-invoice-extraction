@@ -1,0 +1,81 @@
+file,split,raw,sec,merchant,date,total
+Template1_Instance160,seen_test,"{""merchant"": """", ""date"": ""01-Dec-1993"", ""total"": ""254.50 $""}",4.877259016036987,,01-Dec-1993,254.50 $
+Template1_Instance72,seen_test,"{""merchant"": """", ""date"": ""27-Dec-1997"", ""total"": ""413.55 USD""}",4.96518349647522,,27-Dec-1997,413.55 USD
+Template3_Instance160,seen_test,"{""merchant"": ""Kirk, Murphy and Daniels"", ""date"": ""18-Jan-2020"", ""total"": ""709.51 $""}",5.519430637359619,"Kirk, Murphy and Daniels",18-Jan-2020,709.51 $
+Template3_Instance72,seen_test,"{""merchant"": ""Kirk, Murphy and Daniels"", ""date"": ""05-Jan-2005"", ""total"": ""1050.91 EUR""}",5.6681602001190186,"Kirk, Murphy and Daniels",05-Jan-2005,1050.91 EUR
+Template5_Instance160,seen_test,"{""merchant"": ""Bailey Group"", ""date"": ""08-May-1997"", ""total"": ""625.12 EUR""}",5.294859886169434,Bailey Group,08-May-1997,625.12 EUR
+Template5_Instance72,seen_test,"{""merchant"": ""Bailey Group"", ""date"": ""24-Feb-2012"", ""total"": ""466.54 USD""}",5.514817237854004,Bailey Group,24-Feb-2012,466.54 USD
+Template6_Instance160,seen_test,"{""merchant"": """", ""date"": ""28-Sep-2018"", ""total"": ""443.56 EUR""}",5.097485065460205,,28-Sep-2018,443.56 EUR
+Template6_Instance72,seen_test,"{""merchant"": ""Phillips, Thomas and Malone"", ""date"": ""14-Jun-2003"", ""total"": ""53.57 $""}",5.59100866317749,"Phillips, Thomas and Malone",14-Jun-2003,53.57 $
+Template8_Instance160,seen_test,"{""merchant"": ""Graham, Carrillo and Stark"", ""date"": ""26-Mar-2018"", ""total"": ""1120.04 $""}",5.699406385421753,"Graham, Carrillo and Stark",26-Mar-2018,1120.04 $
+Template8_Instance72,seen_test,"{""merchant"": ""Graham, Carrillo and Stark"", ""date"": ""04-Aug-2018"", ""total"": ""378.32 EUR""}",5.655304193496704,"Graham, Carrillo and Stark",04-Aug-2018,378.32 EUR
+Template9_Instance160,seen_test,"{""merchant"": ""Navarro, Ford and Bryan"", ""date"": ""17-Jul-2018"", ""total"": ""901.10 USD""}",5.579106330871582,"Navarro, Ford and Bryan",17-Jul-2018,901.10 USD
+Template9_Instance72,seen_test,"{""merchant"": ""Navarro, Ford and Bryan"", ""date"": ""06-Mar-2007"", ""total"": ""770.73 $""}",5.575604200363159,"Navarro, Ford and Bryan",06-Mar-2007,770.73 $
+Template11_Instance160,seen_test,"{""merchant"": """", ""date"": ""22-Apr-2008"", ""total"": ""552.34 EUR""}",4.94743537902832,,22-Apr-2008,552.34 EUR
+Template11_Instance72,seen_test,"{""merchant"": """", ""date"": ""25-Jul-1999"", ""total"": ""535.50 USD""}",4.878827333450317,,25-Jul-1999,535.50 USD
+Template13_Instance160,seen_test,"{""merchant"": ""Fernandez PLC"", ""date"": ""09-Nov-1995"", ""total"": ""316.04 USD""}",5.434644460678101,Fernandez PLC,09-Nov-1995,316.04 USD
+Template13_Instance72,seen_test,"{""merchant"": ""Fernandez PLC"", ""date"": ""03-Sep-2020"", ""total"": ""555.49 EUR""}",5.392723560333252,Fernandez PLC,03-Sep-2020,555.49 EUR
+Template14_Instance160,seen_test,"{""merchant"": ""Faulkner LLC"", ""date"": ""25-Jul-2014"", ""total"": ""1185.60 EUR""}",5.530190944671631,Faulkner LLC,25-Jul-2014,1185.60 EUR
+Template14_Instance72,seen_test,"{""merchant"": ""Faulkner LLC"", ""date"": ""15-Sep-2014"", ""total"": ""869.11 $""}",5.452021598815918,Faulkner LLC,15-Sep-2014,869.11 $
+Template15_Instance160,seen_test,"{""merchant"": """", ""date"": ""22-Oct-2003"", ""total"": """"}",4.282480478286743,,22-Oct-2003,
+Template15_Instance72,seen_test,"{""merchant"": """", ""date"": ""19-Aug-2014"", ""total"": """"}",4.357898950576782,,19-Aug-2014,
+Template16_Instance160,seen_test,"{""merchant"": ""Woods-Gibbs"", ""date"": ""06-Sep-2010"", ""total"": ""595.53 EUR""}",5.432860851287842,Woods-Gibbs,06-Sep-2010,595.53 EUR
+Template16_Instance72,seen_test,"{""merchant"": ""Woods-Gibbs"", ""date"": ""13-May-2016"", ""total"": ""364.35 EUR""}",5.376501798629761,Woods-Gibbs,13-May-2016,364.35 EUR
+Template17_Instance160,seen_test,"{""merchant"": ""Berg, Ward and Wright"", ""date"": ""31-Jan-2000"", ""total"": ""339.92 $""}",5.605020523071289,"Berg, Ward and Wright",31-Jan-2000,339.92 $
+Template17_Instance72,seen_test,"{""merchant"": ""Berg, Ward and Wright"", ""date"": ""06-Aug-1994"", ""total"": ""422.32 $""}",5.585590839385986,"Berg, Ward and Wright",06-Aug-1994,422.32 $
+Template18_Instance160,seen_test,"{""merchant"": ""SIMPDEHY"", ""date"": ""27-Dec-1996"", ""total"": ""821.11 EUR""}",5.407772779464722,SIMPDEHY,27-Dec-1996,821.11 EUR
+Template18_Instance72,seen_test,"{""merchant"": ""SIMPDEHY"", ""date"": ""05-Aug-2002"", ""total"": ""371.12 $""}",5.4543750286102295,SIMPDEHY,05-Aug-2002,371.12 $
+Template19_Instance160,seen_test,"{""merchant"": ""Yoder LLC"", ""date"": ""30-Nov-1997"", ""total"": """"}",4.6761534214019775,Yoder LLC,30-Nov-1997,
+Template19_Instance72,seen_test,"{""merchant"": ""Yoder LLC"", ""date"": ""10-May-2006"", ""total"": """"}",4.752604722976685,Yoder LLC,10-May-2006,
+Template20_Instance160,seen_test,"{""merchant"": ""Foster, Wells and Martin"", ""date"": """", ""total"": ""691.58 EUR""}",4.750725984573364,"Foster, Wells and Martin",,691.58 EUR
+Template20_Instance72,seen_test,"{""merchant"": ""Foster, Wells and Martin"", ""date"": """", ""total"": ""1059.47 EUR""}",4.917661428451538,"Foster, Wells and Martin",,1059.47 EUR
+Template21_Instance160,seen_test,"{""merchant"": """", ""date"": ""20-Oct-2015"", ""total"": ""899.81 EUR""}",4.924400806427002,,20-Oct-2015,899.81 EUR
+Template21_Instance72,seen_test,"{""merchant"": """", ""date"": ""11-Dec-2007"", ""total"": ""668.76 EUR""}",5.029132604598999,,11-Dec-2007,668.76 EUR
+Template22_Instance160,seen_test,"{""merchant"": """", ""date"": ""19-Sep-1995"", ""total"": ""398.22 EUR""}",4.987069606781006,,19-Sep-1995,398.22 EUR
+Template22_Instance72,seen_test,"{""merchant"": """", ""date"": ""21-Oct-2009"", ""total"": ""1034.01 USD""}",5.052647352218628,,21-Oct-2009,1034.01 USD
+Template23_Instance160,seen_test,"{""merchant"": ""King, Richards and Roy"", ""date"": ""04-Apr-2019"", ""total"": ""400.40 EUR""}",5.45887565612793,"King, Richards and Roy",04-Apr-2019,400.40 EUR
+Template23_Instance72,seen_test,"{""merchant"": """", ""date"": ""03-Mar-2007"", ""total"": ""455.88 $""}",5.003843545913696,,03-Mar-2007,455.88 $
+Template24_Instance160,seen_test,"{""merchant"": """", ""date"": ""20-Dec-2015"", ""total"": """"}",4.354954957962036,,20-Dec-2015,
+Template24_Instance72,seen_test,"{""merchant"": ""Patel-Reid"", ""date"": ""03-Aug-1997"", ""total"": """"}",4.745790243148804,Patel-Reid,03-Aug-1997,
+Template26_Instance160,seen_test,"{""merchant"": ""Jensen Group"", ""date"": ""29-May-2019"", ""total"": """"}",4.671544790267944,Jensen Group,29-May-2019,
+Template26_Instance72,seen_test,"{""merchant"": ""Jensen Group"", ""date"": ""16-Jan-2009"", ""total"": """"}",4.658859968185425,Jensen Group,16-Jan-2009,
+Template27_Instance160,seen_test,"{""merchant"": """", ""date"": ""08-Dec-2016"", ""total"": """"}",4.308448791503906,,08-Dec-2016,
+Template27_Instance72,seen_test,"{""merchant"": """", ""date"": ""04-Jul-2012"", ""total"": """"}",4.296951770782471,,04-Jul-2012,
+Template28_Instance160,seen_test,"{""merchant"": """", ""date"": ""21-Oct-2012"", ""total"": ""403.53 $""}",4.9731714725494385,,21-Oct-2012,403.53 $
+Template28_Instance72,seen_test,"{""merchant"": """", ""date"": ""15-Nov-2012"", ""total"": ""264.84 EUR""}",4.886435031890869,,15-Nov-2012,264.84 EUR
+Template29_Instance160,seen_test,"{""merchant"": """", ""date"": ""07-Oct-2004"", ""total"": ""1106.84 EUR""}",5.074100971221924,,07-Oct-2004,1106.84 EUR
+Template29_Instance72,seen_test,"{""merchant"": """", ""date"": ""12-Jun-2011"", ""total"": ""477.72 $""}",4.902289628982544,,12-Jun-2011,477.72 $
+Template30_Instance160,seen_test,"{""merchant"": """", ""date"": ""11-Jan-2003"", ""total"": """"}",4.380763292312622,,11-Jan-2003,
+Template30_Instance72,seen_test,"{""merchant"": """", ""date"": ""24-Jul-2008"", ""total"": """"}",4.366930723190308,,24-Jul-2008,
+Template31_Instance160,seen_test,"{""merchant"": """", ""date"": ""19-Nov-1994"", ""total"": ""456.52 USD""}",4.9749696254730225,,19-Nov-1994,456.52 USD
+Template31_Instance72,seen_test,"{""merchant"": """", ""date"": ""25-May-2010"", ""total"": ""1212.62 EUR""}",5.0973968505859375,,25-May-2010,1212.62 EUR
+Template33_Instance160,seen_test,"{""merchant"": ""Duran, Morgan and Lopez"", ""date"": ""10-Nov-1998"", ""total"": ""424.57 EUR""}",5.585867881774902,"Duran, Morgan and Lopez",10-Nov-1998,424.57 EUR
+Template33_Instance72,seen_test,"{""merchant"": ""Duran, Morgan and Lopez"", ""date"": ""07-May-2012"", ""total"": ""1370.92 EUR""}",5.687727928161621,"Duran, Morgan and Lopez",07-May-2012,1370.92 EUR
+Template34_Instance160,seen_test,"{""merchant"": ""66636 Hernandez Loaf Suite 714 Lisafurt, LA 33980 US"", ""date"": ""07-Jul-1993"", ""total"": ""340.52 USD""}",7.26421332359314,"66636 Hernandez Loaf Suite 714 Lisafurt, LA 33980 US",07-Jul-1993,340.52 USD
+Template34_Instance72,seen_test,"{""merchant"": """", ""date"": ""24-Aug-2010"", ""total"": ""614.48 EUR""}",4.963592290878296,,24-Aug-2010,614.48 EUR
+Template35_Instance160,seen_test,"{""merchant"": """", ""date"": ""26-Mar-2014"", ""total"": ""437.90 $""}",4.998876571655273,,26-Mar-2014,437.90 $
+Template35_Instance72,seen_test,"{""merchant"": """", ""date"": ""18-Oct-1996"", ""total"": ""1622.28 EUR""}",5.126201629638672,,18-Oct-1996,1622.28 EUR
+Template36_Instance160,seen_test,"{""merchant"": """", ""date"": ""18-Feb-1998"", ""total"": ""447.20 EUR""}",4.996900796890259,,18-Feb-1998,447.20 EUR
+Template36_Instance72,seen_test,"{""merchant"": """", ""date"": ""14-Apr-1995"", ""total"": ""272.63 EUR""}",5.016702890396118,,14-Apr-1995,272.63 EUR
+Template37_Instance160,seen_test,"{""merchant"": ""HHIGH"", ""date"": ""21-Apr-2015"", ""total"": ""464.97 EUR""}",5.295266628265381,HHIGH,21-Apr-2015,464.97 EUR
+Template37_Instance72,seen_test,"{""merchant"": ""HHIGH"", ""date"": ""30-Sep-2003"", ""total"": ""452.71 $""}",5.312316417694092,HHIGH,30-Sep-2003,452.71 $
+Template38_Instance160,seen_test,"{""merchant"": """", ""date"": ""23-Aug-2003"", ""total"": ""1232.67 USD""}",5.046605348587036,,23-Aug-2003,1232.67 USD
+Template38_Instance72,seen_test,"{""merchant"": """", ""date"": ""15-Mar-2000"", ""total"": ""65.52 USD""}",4.897558927536011,,15-Mar-2000,65.52 USD
+Template40_Instance160,seen_test,"{""merchant"": ""Parker, Phillips and Thomas"", ""date"": ""11-Jul-2008"", ""total"": ""1195.10 EUR""}",5.6895365715026855,"Parker, Phillips and Thomas",11-Jul-2008,1195.10 EUR
+Template40_Instance72,seen_test,"{""merchant"": ""Parker, Phillips and Thomas"", ""date"": ""20-Mar-2008"", ""total"": ""619.66 $""}",5.6257219314575195,"Parker, Phillips and Thomas",20-Mar-2008,619.66 $
+Template41_Instance160,seen_test,"{""merchant"": ""Buchanan and Sons"", ""date"": ""15-Jan-2004"", ""total"": ""372.73 $""}",5.510952472686768,Buchanan and Sons,15-Jan-2004,372.73 $
+Template41_Instance72,seen_test,"{""merchant"": ""Buchanan and Sons"", ""date"": ""17-May-2006"", ""total"": ""1028.46 EUR""}",5.647127389907837,Buchanan and Sons,17-May-2006,1028.46 EUR
+Template42_Instance160,seen_test,"{""merchant"": ""White-Owens"", ""date"": ""29-Aug-2000"", ""total"": """"}",4.806754112243652,White-Owens,29-Aug-2000,
+Template42_Instance72,seen_test,"{""merchant"": ""White-Owens"", ""date"": ""22-Sep-2019"", ""total"": """"}",4.812850475311279,White-Owens,22-Sep-2019,
+Template43_Instance160,seen_test,"{""merchant"": ""Paul GibsonandAnderson.com"", ""date"": ""25-Jul-1993"", ""total"": ""1171.62 EUR""}",5.639747619628906,Paul GibsonandAnderson.com,25-Jul-1993,1171.62 EUR
+Template43_Instance72,seen_test,"{""merchant"": ""Paul GibsonandAnderson.com"", ""date"": ""03-Jul-1999"", ""total"": ""406.52 USD""}",5.5777552127838135,Paul GibsonandAnderson.com,03-Jul-1999,406.52 USD
+Template44_Instance160,seen_test,"{""merchant"": ""Knight, Huffman and Moore"", ""date"": ""17-Jun-1994"", ""total"": ""564.99 USD""}",5.451830863952637,"Knight, Huffman and Moore",17-Jun-1994,564.99 USD
+Template44_Instance72,seen_test,"{""merchant"": ""Knight, Huffman and Moore"", ""date"": ""16-Aug-2010"", ""total"": ""214.53 USD""}",5.49765944480896,"Knight, Huffman and Moore",16-Aug-2010,214.53 USD
+Template45_Instance160,seen_test,"{""merchant"": ""Patton, Ortiz and Moore"", ""date"": ""16-May-2022"", ""total"": ""600.38 USD""}",5.609362840652466,"Patton, Ortiz and Moore",16-May-2022,600.38 USD
+Template45_Instance72,seen_test,"{""merchant"": ""Patton, Ortiz and Moore"", ""date"": ""21-Mar-2022"", ""total"": ""515.72 $""}",5.605751037597656,"Patton, Ortiz and Moore",21-Mar-2022,515.72 $
+Template46_Instance160,seen_test,"{""merchant"": """", ""date"": ""05-Nov-2007"", ""total"": ""1049.11 EUR""}",5.136549472808838,,05-Nov-2007,1049.11 EUR
+Template46_Instance72,seen_test,"{""merchant"": ""Morton-Leach"", ""date"": ""08-Dec-1999"", ""total"": ""489.78 EUR""}",5.4113733768463135,Morton-Leach,08-Dec-1999,489.78 EUR
+Template47_Instance160,seen_test,"{""merchant"": ""Rogers, Olson and Sanders"", ""date"": ""17-Sep-2002"", ""total"": ""357.68 USD""}",5.693868637084961,"Rogers, Olson and Sanders",17-Sep-2002,357.68 USD
+Template47_Instance72,seen_test,"{""merchant"": ""Rogers, Olson and Sanders"", ""date"": ""08-Apr-2018"", ""total"": ""514.04 EUR""}",5.58460545539856,"Rogers, Olson and Sanders",08-Apr-2018,514.04 EUR
+Template48_Instance160,seen_test,"{""merchant"": ""Brooks LLC"", ""date"": ""11-Oct-1996"", ""total"": ""528.96 $""}",5.311594724655151,Brooks LLC,11-Oct-1996,528.96 $
+Template48_Instance72,seen_test,"{""merchant"": ""Brooks LLC"", ""date"": ""21-May-2003"", ""total"": ""491.44 $""}",5.304486513137817,Brooks LLC,21-May-2003,491.44 $

@@ -1,0 +1,141 @@
+file,split,raw,sec,merchant,date,total
+Template1_Instance76,dev,"```json
+{
+  ""merchant"": ""C9"",
+  ""date"": ""02-Dec-2011"",
+  ""total"": ""403.03 USD""
+}
+```",5.1177825927734375,C9,02-Dec-2011,403.03 USD
+Template3_Instance76,dev,"```json
+{
+  ""merchant"": ""Kirk, Murphy and Daniels"",
+  ""date"": ""04-Aug-2007"",
+  ""total"": ""127.75""
+}
+```",5.215721130371094,"Kirk, Murphy and Daniels",04-Aug-2007,127.75
+Template5_Instance76,dev,"```json
+{
+  ""merchant"": ""Bailey Group"",
+  ""date"": ""06-Nov-2006"",
+  ""total"": ""621.51 EUR""
+}
+```",5.13300347328186,Bailey Group,06-Nov-2006,621.51 EUR
+Template6_Instance76,dev,"```json
+{
+  ""merchant"": ""Phillips, Thomas and Malone"",
+  ""date"": ""21-Mar-2002"",
+  ""total"": ""930.48 EUR""
+}
+```",5.379581451416016,"Phillips, Thomas and Malone",21-Mar-2002,930.48 EUR
+Template8_Instance76,dev,"```json
+{
+  ""merchant"": ""Graham, Carrillo and Stark"",
+  ""date"": ""15-May-2017"",
+  ""total"": ""975.85 EUR""
+}
+```",5.469486236572266,"Graham, Carrillo and Stark",15-May-2017,975.85 EUR
+Template9_Instance76,dev,"```json
+{
+  ""merchant"": ""Navarro, Ford and Bryan"",
+  ""date"": ""30-Sep-2002"",
+  ""total"": ""346.43 EUR""
+}
+```",5.404040336608887,"Navarro, Ford and Bryan",30-Sep-2002,346.43 EUR
+Template11_Instance76,dev,"```json
+{
+  ""merchant"": ""Between south know."",
+  ""date"": ""23-Jun-2011"",
+  ""total"": ""303.32""
+}
+```",5.002232551574707,Between south know.,23-Jun-2011,303.32
+Template13_Instance76,dev,"```json
+{
+  ""merchant"": ""Fernandez PLC"",
+  ""date"": ""30-Sep-2009"",
+  ""total"": ""617.64""
+}
+```",5.097435235977173,Fernandez PLC,30-Sep-2009,617.64
+Template14_Instance76,dev,"```json
+{
+  ""merchant"": ""Faulkner LLC"",
+  ""date"": ""20-Apr-2017"",
+  ""total"": ""371.89 USD""
+}
+```",5.170089244842529,Faulkner LLC,20-Apr-2017,371.89 USD
+Template15_Instance76,dev,"```json
+{
+  ""merchant"": ""https://www.atkins-small.com/"",
+  ""date"": ""29-Nov-1999"",
+  ""total"": """"
+}
+```",4.7809977531433105,https://www.atkins-small.com/,29-Nov-1999,
+Template16_Instance76,dev,"```json
+{
+  ""merchant"": ""Woods-Gibbs"",
+  ""date"": ""02-Aug-2014"",
+  ""total"": ""552.74 EUR""
+}
+```",5.106529712677002,Woods-Gibbs,02-Aug-2014,552.74 EUR
+Template17_Instance76,dev,"```json
+{
+  ""merchant"": ""Berg, Ward and Wright"",
+  ""date"": ""24-Jun-2019"",
+  ""total"": ""421.67 EUR""
+}
+```",5.251383543014526,"Berg, Ward and Wright",24-Jun-2019,421.67 EUR
+Template18_Instance76,dev,"```json
+{
+  ""merchant"": ""SIMPDEHY"",
+  ""date"": ""31-Aug-2003"",
+  ""total"": ""346.06 USD""
+}
+```",5.07428503036499,SIMPDEHY,31-Aug-2003,346.06 USD
+Template19_Instance76,dev,"```json
+{
+  ""merchant"": ""Yoder LLC"",
+  ""date"": ""07-May-2020"",
+  ""total"": """"
+}
+```",4.538555383682251,Yoder LLC,07-May-2020,
+Template20_Instance76,dev,"```json
+{
+  ""merchant"": ""Foster, Wells and Martin"",
+  ""date"": """",
+  ""total"": ""1157.63 USD""
+}
+```",4.713739633560181,"Foster, Wells and Martin",,1157.63 USD
+Template21_Instance76,dev,"```json
+{
+  ""merchant"": ""Murphy-Gallegos"",
+  ""date"": ""22-Nov-1996"",
+  ""total"": ""606.07 USD""
+}
+```",5.275588750839233,Murphy-Gallegos,22-Nov-1996,606.07 USD
+Template22_Instance76,dev,"```json
+{
+  ""merchant"": ""potter.com"",
+  ""date"": ""08-Feb-2018"",
+  ""total"": ""1715.39 USD""
+}
+```",5.160568952560425,potter.com,08-Feb-2018,1715.39 USD
+Template23_Instance76,dev,"```json
+{
+  ""merchant"": ""King, Richards and Roy"",
+  ""date"": ""21-Mar-2020"",
+  ""total"": ""367.25 EUR""
+}
+```",5.3000407218933105,"King, Richards and Roy",21-Mar-2020,367.25 EUR
+Template24_Instance76,dev,"```json
+{
+  ""merchant"": ""Patel-Reid"",
+  ""date"": ""20-Jun-2014"",
+  ""total"": """"
+}
+```",4.74784517288208,Patel-Reid,20-Jun-2014,
+Template26_Instance76,dev,"```json
+{
+  ""merchant"": ""Jensen Group"",
+  ""date"": ""12-Sep-2005"",
+  ""total"": ""$73.18""
+}
+```",5.037611484527588,Jensen Group,12-Sep-2005,$73.18

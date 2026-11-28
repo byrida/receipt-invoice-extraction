@@ -1,0 +1,13 @@
+# secrets and local files
+.env
+*.token
+*token*.txt
+kaggle.json
+# data and large files (never commit datasets)
+data/
+*.jpg
+*.jpeg
+*.png
+*.zip
+__pycache__/
+.ipynb_checkpoints/

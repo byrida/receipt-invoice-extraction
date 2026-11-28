@@ -1,0 +1,10 @@
+method,field,low,high,p
+EasyOCR,merchant lenient,38/58,17/59,0.0001
+EasyOCR,date,51/58,35/59,0.0007
+EasyOCR,total,46/58,37/59,0.0665
+zero-shot,merchant lenient,58/58,52/59,0.0129
+zero-shot,date,55/58,57/59,0.6793
+zero-shot,total,57/58,53/59,0.1138
+receipt LoRA,merchant lenient,58/58,52/59,0.0129
+receipt LoRA,date,58/58,58/59,1.0
+receipt LoRA,total,56/58,55/59,0.6793

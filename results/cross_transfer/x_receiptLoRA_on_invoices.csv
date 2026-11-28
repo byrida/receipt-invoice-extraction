@@ -1,0 +1,81 @@
+file,split,raw,sec,merchant,date,total
+Template2_Instance184,unseen_test,"{""merchant"": ""Barnes, Garcia and Martin"", ""date"": ""03-Mar-2014"", ""total"": ""396.07 $""}",5.7412919998168945,"Barnes, Garcia and Martin",03-Mar-2014,396.07 $
+Template2_Instance111,unseen_test,"{""merchant"": ""Barnes, Garcia and Martin"", ""date"": ""02-Jul-2008"", ""total"": ""160.46 $""}",5.730141639709473,"Barnes, Garcia and Martin",02-Jul-2008,160.46 $
+Template2_Instance125,unseen_test,"{""merchant"": ""Barnes, Garcia and Martin"", ""date"": ""04-Oct-2010"", ""total"": ""362.01 $""}",5.826193571090698,"Barnes, Garcia and Martin",04-Oct-2010,362.01 $
+Template2_Instance61,unseen_test,"{""merchant"": ""Barnes, Garcia and Martin"", ""date"": ""14-Apr-2021"", ""total"": ""1377.03 USD""}",5.890291213989258,"Barnes, Garcia and Martin",14-Apr-2021,1377.03 USD
+Template2_Instance34,unseen_test,"{""merchant"": ""Barnes, Garcia and Martin"", ""date"": ""30-Jul-1994"", ""total"": ""648.55 $""}",5.834081172943115,"Barnes, Garcia and Martin",30-Jul-1994,648.55 $
+Template2_Instance22,unseen_test,"{""merchant"": ""Barnes, Garcia and Martin"", ""date"": ""06-Nov-2011"", ""total"": ""638.03 USD""}",5.815209865570068,"Barnes, Garcia and Martin",06-Nov-2011,638.03 USD
+Template2_Instance160,unseen_test,"{""merchant"": ""Barnes, Garcia and Martin"", ""date"": ""03-Jun-2011"", ""total"": ""699.22 EUR""}",5.760099649429321,"Barnes, Garcia and Martin",03-Jun-2011,699.22 EUR
+Template2_Instance72,unseen_test,"{""merchant"": ""Barnes, Garcia and Martin"", ""date"": ""13-Oct-2019"", ""total"": ""244.25 $""}",5.699169397354126,"Barnes, Garcia and Martin",13-Oct-2019,244.25 $
+Template4_Instance184,unseen_test,"{""merchant"": ""Huff-Bryan"", ""date"": ""10-Aug-1998"", ""total"": ""411.83 USD""}",5.357314348220825,Huff-Bryan,10-Aug-1998,411.83 USD
+Template4_Instance111,unseen_test,"{""merchant"": ""Huff-Bryan"", ""date"": ""08-Apr-1999"", ""total"": ""441.91 EUR""}",5.365292310714722,Huff-Bryan,08-Apr-1999,441.91 EUR
+Template4_Instance125,unseen_test,"{""merchant"": ""Huff-Bryan"", ""date"": ""15-Nov-2008"", ""total"": ""300.78 $""}",5.388523101806641,Huff-Bryan,15-Nov-2008,300.78 $
+Template4_Instance61,unseen_test,"{""merchant"": ""Huff-Bryan"", ""date"": ""09-Apr-2000"", ""total"": ""137.55 EUR""}",5.394479274749756,Huff-Bryan,09-Apr-2000,137.55 EUR
+Template4_Instance34,unseen_test,"{""merchant"": ""Huff-Bryan"", ""date"": ""08-Jan-2000"", ""total"": ""775.22""}",5.315665006637573,Huff-Bryan,08-Jan-2000,775.22
+Template4_Instance22,unseen_test,"{""merchant"": ""Huff-Bryan"", ""date"": ""27-Dec-2022"", ""total"": ""804.34 $""}",5.550894498825073,Huff-Bryan,27-Dec-2022,804.34 $
+Template4_Instance160,unseen_test,"{""merchant"": ""Huff-Bryan"", ""date"": ""01-Dec-1994"", ""total"": ""1669.41 $""}",5.587800025939941,Huff-Bryan,01-Dec-1994,1669.41 $
+Template4_Instance72,unseen_test,"{""merchant"": ""Huff-Bryan"", ""date"": ""25-Jul-2001"", ""total"": ""971.87""}",5.3827972412109375,Huff-Bryan,25-Jul-2001,971.87
+Template7_Instance184,unseen_test,"{""merchant"": ""White and Sons"", ""date"": ""06-Sep-2007"", ""total"": ""36.64 EUR""}",5.317317485809326,White and Sons,06-Sep-2007,36.64 EUR
+Template7_Instance111,unseen_test,"{""merchant"": ""White and Sons"", ""date"": ""10-May-1995"", ""total"": ""700.15 EUR""}",5.460893869400024,White and Sons,10-May-1995,700.15 EUR
+Template7_Instance125,unseen_test,"{""merchant"": ""White and Sons"", ""date"": ""28-May-2021"", ""total"": ""1238.12 EUR""}",5.412425756454468,White and Sons,28-May-2021,1238.12 EUR
+Template7_Instance61,unseen_test,"{""merchant"": ""White and Sons"", ""date"": ""02-Feb-1998"", ""total"": ""304.36 EUR""}",5.308025121688843,White and Sons,02-Feb-1998,304.36 EUR
+Template7_Instance34,unseen_test,"{""merchant"": ""White and Sons"", ""date"": ""31-Dec-2022"", ""total"": ""1205.76 USD""}",5.455255031585693,White and Sons,31-Dec-2022,1205.76 USD
+Template7_Instance22,unseen_test,"{""merchant"": ""White and Sons"", ""date"": ""02-Sep-2014"", ""total"": ""379.24 $""}",5.241330862045288,White and Sons,02-Sep-2014,379.24 $
+Template7_Instance160,unseen_test,"{""merchant"": ""White and Sons"", ""date"": ""23-Mar-1999"", ""total"": ""809.72 USD""}",5.300018548965454,White and Sons,23-Mar-1999,809.72 USD
+Template7_Instance72,unseen_test,"{""merchant"": ""White and Sons"", ""date"": ""30-Jun-2006"", ""total"": ""291.85 USD""}",5.276794195175171,White and Sons,30-Jun-2006,291.85 USD
+Template10_Instance184,unseen_test,"{""merchant"": ""HGH"", ""date"": ""21-Jan-2011"", ""total"": ""797.36 USD""}",5.31812596321106,HGH,21-Jan-2011,797.36 USD
+Template10_Instance111,unseen_test,"{""merchant"": ""McLean-Cochran"", ""date"": ""04-May-1997"", ""total"": ""1301.29 USD""}",5.586935758590698,McLean-Cochran,04-May-1997,1301.29 USD
+Template10_Instance125,unseen_test,"{""merchant"": ""McLean-Cochran"", ""date"": ""03-Jan-2020"", ""total"": ""887.82 EUR""}",5.554909706115723,McLean-Cochran,03-Jan-2020,887.82 EUR
+Template10_Instance61,unseen_test,"{""merchant"": ""McLean-Cochran"", ""date"": ""13-Oct-1998"", ""total"": ""813.17 $""}",5.5052478313446045,McLean-Cochran,13-Oct-1998,813.17 $
+Template10_Instance34,unseen_test,"{""merchant"": ""McLean-Cochran"", ""date"": ""20-Jul-2022"", ""total"": ""1086.77 USD""}",5.672895431518555,McLean-Cochran,20-Jul-2022,1086.77 USD
+Template10_Instance22,unseen_test,"{""merchant"": ""HGH"", ""date"": ""30-Jul-2014"", ""total"": ""141.40 $""}",5.247232675552368,HGH,30-Jul-2014,141.40 $
+Template10_Instance160,unseen_test,"{""merchant"": ""McLean-Cochran"", ""date"": ""02-Jun-1995"", ""total"": ""718.49 $""}",5.535857200622559,McLean-Cochran,02-Jun-1995,718.49 $
+Template10_Instance72,unseen_test,"{""merchant"": ""HGH"", ""date"": ""19-Aug-1995"", ""total"": ""1948.13 $""}",5.403038501739502,HGH,19-Aug-1995,1948.13 $
+Template12_Instance184,unseen_test,"{""merchant"": ""Richardson-Davis"", ""date"": ""22-Feb-2018"", ""total"": ""1092.46 USD""}",5.5369553565979,Richardson-Davis,22-Feb-2018,1092.46 USD
+Template12_Instance111,unseen_test,"{""merchant"": ""Richardson-Davis"", ""date"": ""22-Sep-2001"", ""total"": ""105.47 USD""}",5.714984178543091,Richardson-Davis,22-Sep-2001,105.47 USD
+Template12_Instance125,unseen_test,"{""merchant"": ""Richardson-Davis"", ""date"": ""21-Oct-2005"", ""total"": ""993.38""}",5.403709650039673,Richardson-Davis,21-Oct-2005,993.38
+Template12_Instance61,unseen_test,"{""merchant"": ""Richardson-Davis"", ""date"": ""19-Aug-2014"", ""total"": ""1210.51 EUR""}",5.590594530105591,Richardson-Davis,19-Aug-2014,1210.51 EUR
+Template12_Instance34,unseen_test,"{""merchant"": ""Richardson-Davis"", ""date"": ""01-Feb-1995"", ""total"": ""528.03""}",5.334788799285889,Richardson-Davis,01-Feb-1995,528.03
+Template12_Instance22,unseen_test,"{""merchant"": ""Richardson-Davis"", ""date"": ""21-Aug-2007"", ""total"": ""499.05 USD""}",5.456757545471191,Richardson-Davis,21-Aug-2007,499.05 USD
+Template12_Instance160,unseen_test,"{""merchant"": ""Richardson-Davis"", ""date"": ""05-Mar-1997"", ""total"": ""1020.67 EUR""}",5.546343088150024,Richardson-Davis,05-Mar-1997,1020.67 EUR
+Template12_Instance72,unseen_test,"{""merchant"": ""Richardson-Davis"", ""date"": ""06-Oct-2011"", ""total"": ""107.03""}",5.431961297988892,Richardson-Davis,06-Oct-2011,107.03
+Template25_Instance184,unseen_test,"{""merchant"": ""Kelly-Moss"", ""date"": ""09-Oct-2003"", ""total"": ""728.83 USD""}",5.413618326187134,Kelly-Moss,09-Oct-2003,728.83 USD
+Template25_Instance111,unseen_test,"{""merchant"": ""Kelly-Moss"", ""date"": ""28-Jan-1998"", ""total"": ""380.92 $""}",5.345341920852661,Kelly-Moss,28-Jan-1998,380.92 $
+Template25_Instance125,unseen_test,"{""merchant"": ""Kelly-Moss"", ""date"": ""06-Dec-2020"", ""total"": ""774.97 USD""}",5.382746696472168,Kelly-Moss,06-Dec-2020,774.97 USD
+Template25_Instance61,unseen_test,"{""merchant"": ""Kelly-Moss"", ""date"": ""05-Nov-1994"", ""total"": ""390.73 EUR""}",5.3894689083099365,Kelly-Moss,05-Nov-1994,390.73 EUR
+Template25_Instance34,unseen_test,"{""merchant"": ""Kelly-Moss"", ""date"": ""11-Feb-2020"", ""total"": ""735.27 USD""}",5.366631269454956,Kelly-Moss,11-Feb-2020,735.27 USD
+Template25_Instance22,unseen_test,"{""merchant"": ""Kelly-Moss"", ""date"": ""29-Nov-2022"", ""total"": ""228.04 USD""}",5.258106470108032,Kelly-Moss,29-Nov-2022,228.04 USD
+Template25_Instance160,unseen_test,"{""merchant"": ""Kelly-Moss"", ""date"": ""25-Sep-1995"", ""total"": ""772.96 EUR""}",5.411705017089844,Kelly-Moss,25-Sep-1995,772.96 EUR
+Template25_Instance72,unseen_test,"{""merchant"": ""Kelly-Moss"", ""date"": ""01-Jun-2022"", ""total"": ""359.51 USD""}",5.366014719009399,Kelly-Moss,01-Jun-2022,359.51 USD
+Template32_Instance184,unseen_test,"{""merchant"": ""Miller Inc"", ""date"": ""04-Nov-2017"", ""total"": ""313.26 EUR""}",5.301776647567749,Miller Inc,04-Nov-2017,313.26 EUR
+Template32_Instance111,unseen_test,"{""merchant"": ""Miller Inc"", ""date"": ""20-Mar-2008"", ""total"": ""232.02 USD""}",5.206595182418823,Miller Inc,20-Mar-2008,232.02 USD
+Template32_Instance125,unseen_test,"{""merchant"": ""Miller Inc"", ""date"": ""13-Feb-2022"", ""total"": ""604.07 EUR""}",5.270399332046509,Miller Inc,13-Feb-2022,604.07 EUR
+Template32_Instance61,unseen_test,"{""merchant"": ""Miller Inc"", ""date"": ""12-Sep-2008"", ""total"": ""780.46 EUR""}",5.18015718460083,Miller Inc,12-Sep-2008,780.46 EUR
+Template32_Instance34,unseen_test,"{""merchant"": ""Miller Inc"", ""date"": ""18-Jun-2014"", ""total"": ""554.80 $""}",5.171290397644043,Miller Inc,18-Jun-2014,554.80 $
+Template32_Instance22,unseen_test,"{""merchant"": ""Miller Inc."", ""date"": ""21-Apr-2011"", ""total"": ""421.70 USD""}",5.232348918914795,Miller Inc.,21-Apr-2011,421.70 USD
+Template32_Instance160,unseen_test,"{""merchant"": ""Miller Inc"", ""date"": ""09-Jan-2022"", ""total"": ""230.56 $""}",5.2119669914245605,Miller Inc,09-Jan-2022,230.56 $
+Template32_Instance72,unseen_test,"{""merchant"": ""Miller Inc."", ""date"": ""13-Aug-2011"", ""total"": ""371.56 EUR""}",5.2101404666900635,Miller Inc.,13-Aug-2011,371.56 EUR
+Template39_Instance184,unseen_test,"{""merchant"": ""LCSR"", ""date"": ""02-Aug-2020"", ""total"": ""1633.34 USD""}",5.347782373428345,LCSR,02-Aug-2020,1633.34 USD
+Template39_Instance111,unseen_test,"{""merchant"": ""LCSR"", ""date"": ""20-Sep-2010"", ""total"": """"}",4.565251588821411,LCSR,20-Sep-2010,
+Template39_Instance125,unseen_test,"{""merchant"": ""LCSR"", ""date"": ""24-May-2016"", ""total"": ""307.75 EUR""}",5.201657295227051,LCSR,24-May-2016,307.75 EUR
+Template39_Instance61,unseen_test,"{""merchant"": ""LCSR"", ""date"": ""03-Sep-2005"", ""total"": """"}",4.59748101234436,LCSR,03-Sep-2005,
+Template39_Instance34,unseen_test,"{""merchant"": ""LCSR"", ""date"": ""13-Nov-2010"", ""total"": """"}",4.625225067138672,LCSR,13-Nov-2010,
+Template39_Instance22,unseen_test,"{""merchant"": ""LCSR"", ""date"": ""25-Mar-2001"", ""total"": """"}",4.616544961929321,LCSR,25-Mar-2001,
+Template39_Instance160,unseen_test,"{""merchant"": ""LCSR"", ""date"": ""19-Dec-2004"", ""total"": """"}",4.614608287811279,LCSR,19-Dec-2004,
+Template39_Instance72,unseen_test,"{""merchant"": ""LCSR"", ""date"": ""18-Apr-2021"", ""total"": ""626.64 EUR""}",5.242666721343994,LCSR,18-Apr-2021,626.64 EUR
+Template49_Instance184,unseen_test,"{""merchant"": ""Robinson-Carson"", ""date"": ""10-Feb-2013"", ""total"": ""477.87 $""}",5.54373836517334,Robinson-Carson,10-Feb-2013,477.87 $
+Template49_Instance111,unseen_test,"{""merchant"": ""Robinson-Carson"", ""date"": ""03-Mar-2009"", ""total"": ""1098.16 USD""}",5.595003128051758,Robinson-Carson,03-Mar-2009,1098.16 USD
+Template49_Instance125,unseen_test,"{""merchant"": ""Robinson-Carson"", ""date"": ""05-Dec-2017"", ""total"": ""391.07""}",5.371861219406128,Robinson-Carson,05-Dec-2017,391.07
+Template49_Instance61,unseen_test,"{""merchant"": ""Robinson-Carson"", ""date"": ""22-Jan-1999"", ""total"": ""302.60 $""}",5.578969478607178,Robinson-Carson,22-Jan-1999,302.60 $
+Template49_Instance34,unseen_test,"{""merchant"": ""Robinson-Carson"", ""date"": ""05-Jan-2009"", ""total"": ""514.12 USD""}",5.520265102386475,Robinson-Carson,05-Jan-2009,514.12 USD
+Template49_Instance22,unseen_test,"{""merchant"": ""Robinson-Carson"", ""date"": ""18-Dec-2016"", ""total"": ""374.19 EUR""}",5.9008519649505615,Robinson-Carson,18-Dec-2016,374.19 EUR
+Template49_Instance160,unseen_test,"{""merchant"": ""Robinson-Carson"", ""date"": ""08-Sep-2022"", ""total"": ""644.92 USD""}",5.501204490661621,Robinson-Carson,08-Sep-2022,644.92 USD
+Template49_Instance72,unseen_test,"{""merchant"": ""Robinson-Carson"", ""date"": ""30-Oct-2004"", ""total"": ""44.35 USD""}",5.4095778465271,Robinson-Carson,30-Oct-2004,44.35 USD
+Template50_Instance184,unseen_test,"{""merchant"": ""Mallory Wallace"", ""date"": ""22-Aug-1999"", ""total"": ""120.56""}",5.2283830642700195,Mallory Wallace,22-Aug-1999,120.56
+Template50_Instance111,unseen_test,"{""merchant"": ""Cooper"", ""date"": ""27-Mar-2017"", ""total"": ""223.79""}",5.078601598739624,Cooper,27-Mar-2017,223.79
+Template50_Instance125,unseen_test,"{""merchant"": ""Melton.biz"", ""date"": ""25-Apr-2002"", ""total"": ""459.39 EUR""}",5.300538539886475,Melton.biz,25-Apr-2002,459.39 EUR
+Template50_Instance61,unseen_test,"{""merchant"": ""Stein-Fernandez"", ""date"": ""02-Feb-2015"", ""total"": ""415.56 USD""}",5.481978416442871,Stein-Fernandez,02-Feb-2015,415.56 USD
+Template50_Instance34,unseen_test,"{""merchant"": ""Mora Hansen"", ""date"": ""11-Dec-1998"", ""total"": ""223.41 USD""}",5.30880069732666,Mora Hansen,11-Dec-1998,223.41 USD
+Template50_Instance22,unseen_test,"{""merchant"": ""Stein-Fernandez"", ""date"": ""13-Oct-2009"", ""total"": ""504.65 USD""}",5.578803062438965,Stein-Fernandez,13-Oct-2009,504.65 USD
+Template50_Instance160,unseen_test,"{""merchant"": ""Stein-Fernandez"", ""date"": ""12-Dec-2016"", ""total"": ""818.85 EUR""}",5.537623405456543,Stein-Fernandez,12-Dec-2016,818.85 EUR
+Template50_Instance72,unseen_test,"{""merchant"": ""Stein-Fernandez"", ""date"": ""28-Jul-1996"", ""total"": ""597.09 USD""}",5.433767318725586,Stein-Fernandez,28-Jul-1996,597.09 USD

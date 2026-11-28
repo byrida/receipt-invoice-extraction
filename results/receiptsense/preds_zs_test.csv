@@ -1,0 +1,547 @@
+file,split,raw,sec,merchant,date,total
+25de4d10-d3a4-4905-abf2-de98e55e7213,test,"```json
+{
+  ""merchant"": ""TotalEnergies"",
+  ""date"": ""29-12-2022"",
+  ""total"": ""152.00""
+}
+```",8.920969486236572,TotalEnergies,29-12-2022,152.00
+549880e8-3d69-4461-9780-c9783eaa93e5,test,"```json
+{
+    ""merchant"": ""LC WAIIKIKI"",
+    ""date"": ""2/2/2022"",
+    ""total"": ""89.00""
+}
+```",8.678756713867188,LC WAIIKIKI,2/2/2022,89.00
+6cb447b4-8ef6-433d-81c0-29fad44af87d,test,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2022-06-16"",
+  ""total"": ""621.00 L.E""
+}
+```",7.080880641937256,Abu Auf,2022-06-16,621.00 L.E
+fe644b82-ff72-4209-9775-ba180655f28d,test,"```json
+{
+  ""merchant"": ""Emarat Misr"",
+  ""date"": ""23/10/2021"",
+  ""total"": ""L.E.76.00""
+}
+```",9.057430744171143,Emarat Misr,23/10/2021,L.E.76.00
+1acba94c-de36-44b4-9f6f-856a9a77af85,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""15/8/2023"",
+  ""total"": ""LE34.00""
+}
+```",8.933079957962036,GOURMET FOOD STORES,15/8/2023,LE34.00
+55295b82-647b-4aa4-a999-d61cd647cf2d,test,"```json
+{
+  ""merchant"": ""Emarat Misr"",
+  ""date"": ""06/22/23"",
+  ""total"": ""196.00""
+}
+```",8.717317581176758,Emarat Misr,06/22/23,196.00
+0101b065-9046-4c1b-b6be-2c3e95884ffa,test,"```json
+{
+  ""merchant"": ""BORG ALATEBAA PHAR"",
+  ""date"": ""MAY 09, 22"",
+  ""total"": ""EGP 405.00""
+}
+```",9.143548488616943,BORG ALATEBAA PHAR,"MAY 09, 22",EGP 405.00
+05a987bc-1582-4b07-b7a5-d1639c3a0ae6,test,"```json
+{
+  ""merchant"": ""LC WAIIKIKI"",
+  ""date"": ""03-Nov-22"",
+  ""total"": ""LE 299.00""
+}
+```",8.658218383789062,LC WAIIKIKI,03-Nov-22,LE 299.00
+13529b54-c521-4cb6-8843-1df9df0a9cdb,test,"```json
+{
+  ""merchant"": ""Emarat Misr-El Rehab(2011)"",
+  ""date"": ""19/06/23"",
+  ""total"": ""88.00""
+}
+```",9.095457077026367,Emarat Misr-El Rehab(2011),19/06/23,88.00
+1d6030fb-e6a8-4abc-8ee2-41abd70fa784,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""1/3/2023"",
+  ""total"": ""799.00""
+}
+```",8.822785139083862,LC WAIKIKI,1/3/2023,799.00
+0da477e6-06a2-4eaf-b233-0477382bf31e,test,"```json
+{
+  ""merchant"": ""TEMA RETAIL EG"",
+  ""date"": ""4/19/2023"",
+  ""total"": ""LE 1,397.00""
+}
+```",9.250503540039062,TEMA RETAIL EG,4/19/2023,"LE 1,397.00"
+ba942b19-e4db-4fa8-815d-f0a7e3eaf788,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""29-Jun-23"",
+  ""total"": ""LE 448.00""
+}
+```",9.036449670791626,LC WAIKIKI,29-Jun-23,LE 448.00
+173701f7-9f52-4bcf-af94-2f37735ba30e,test,"```json
+{
+  ""merchant"": ""Welcome To Defacto Almaza City Center Cairo - Egypt"",
+  ""date"": ""11.08.2021"",
+  ""total"": ""199,00""
+}
+```",9.41519832611084,Welcome To Defacto Almaza City Center Cairo - Egypt,11.08.2021,"199,00"
+89567670-0d63-4750-92da-2a92a64c36da,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""07/24/2022"",
+  ""total"": ""162.6""
+}
+```",8.846967935562134,GOURMET FOOD STORES,07/24/2022,162.6
+6bd2b348-4223-4d1c-87ab-3c6351f90340,test,"```json
+{
+    ""merchant"": ""LC WAIKIKI"",
+    ""date"": ""12/26/2022"",
+    ""total"": ""LE 961.00""
+}
+```",9.010515928268433,LC WAIKIKI,12/26/2022,LE 961.00
+9aedacf3-fcaf-4d03-8153-2a9e9a1b1374,test,"```json
+{
+  ""merchant"": ""TEMA RETAIL EG"",
+  ""date"": ""6/6/2023"",
+  ""total"": ""129.00""
+}
+```",8.512808561325073,TEMA RETAIL EG,6/6/2023,129.00
+31b2d5f8-6bf4-42ac-a5b8-243299f9d871,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""04-Jan-22"",
+  ""total"": ""LE 229.00""
+}
+```",8.610646486282349,LC WAIKIKI,04-Jan-22,LE 229.00
+35e276b0-ba33-4487-accc-37799604a4fe,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""7/7/2022"",
+  ""total"": ""LE633.29""
+}
+```",8.903751134872437,GOURMET FOOD STORES,7/7/2022,LE633.29
+f28bceb5-0b92-4657-96a7-224744dcbc77,test,"```json
+{
+  ""merchant"": ""MEN'S CLUB"",
+  ""date"": ""12/7/2023"",
+  ""total"": ""1152.01""
+}
+```",8.81307601928711,MEN'S CLUB,12/7/2023,1152.01
+ecc7486b-978b-4d02-98ed-8c0829d6b06f,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""05-Nov-22"",
+  ""total"": ""LE 229.00""
+}
+```",8.971487045288086,LC WAIKIKI,05-Nov-22,LE 229.00
+213f530a-d084-4467-b44c-df9c2b0c3453,test,"```json
+{
+  ""merchant"": ""The Way to go"",
+  ""date"": ""25/06/2022"",
+  ""total"": ""76.00""
+}
+```",8.852844953536987,The Way to go,25/06/2022,76.00
+6bc41c19-10d6-47ce-860a-2d85a9636570,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""6/11/2022"",
+  ""total"": ""LE263.00""
+}
+```",8.893604755401611,GOURMET FOOD STORES,6/11/2022,LE263.00
+9cfa6d0d-584a-4162-9386-dc00a85ee75f,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""16/8/2023"",
+  ""total"": ""LE60.50""
+}
+```",8.71221375465393,GOURMET FOOD STORES,16/8/2023,LE60.50
+5c487c3e-9441-413d-bd6e-5805b48e8106,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""15/7/2023"",
+  ""total"": ""LE322.00""
+}
+```",8.938843488693237,GOURMET FOOD STORES,15/7/2023,LE322.00
+6ef8532b-a897-45c8-8afe-2c8e4618d844,test,"```json
+{
+  ""merchant"": ""City Center Maadi 7"",
+  ""date"": ""2021-08-19"",
+  ""total"": ""65.00 L.E""
+}
+```",8.787569046020508,City Center Maadi 7,2021-08-19,65.00 L.E
+f5eb272f-c670-4876-8b49-7c66f24164cf,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""1/10/2023"",
+  ""total"": ""LE216.00""
+}
+```",8.85469126701355,GOURMET FOOD STORES,1/10/2023,LE216.00
+1b4e35ca-95ff-4724-b3af-ffb3cd367deb,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""28-FEB-22"",
+  ""total"": ""LE 598.00""
+}
+```",9.00344443321228,LC WAIKIKI,28-FEB-22,LE 598.00
+552c8d05-ebbb-44da-98bd-db9e8f0faf35,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""07-FEB-22"",
+  ""total"": ""636.00""
+}
+```",8.87664794921875,LC WAIKIKI,07-FEB-22,636.00
+4cf53171-c5a3-4bdd-a868-eebd63fc8b33,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""19-FEB-22"",
+  ""total"": ""LE 427.00""
+}
+```",8.945049047470093,LC WAIKIKI,19-FEB-22,LE 427.00
+5c4afc58-644a-4559-99c1-c28ca8734552,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""04-Jun-21"",
+  ""total"": ""-391.00""
+}
+```",8.479333639144897,LC WAIKIKI,04-Jun-21,-391.00
+6b43b95d-f272-496e-abed-63f2e11fa437,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""30-May-22"",
+  ""total"": ""LE 399.99""
+}
+```",8.615546464920044,LC WAIKIKI,30-May-22,LE 399.99
+0f721c4f-04c5-4b74-80af-0996f4b87488,test,"```json
+{
+  ""merchant"": ""LC VAIKIKI"",
+  ""date"": ""16-May-22"",
+  ""total"": ""LE 218.00""
+}
+```",8.765448570251465,LC VAIKIKI,16-May-22,LE 218.00
+49b07479-e75d-4873-8cbc-f38c6dd424cd,test,"```json
+{
+  ""merchant"": ""Emarat Misr"",
+  ""date"": ""05/29/23"",
+  ""total"": ""357.00""
+}
+```",8.626568794250488,Emarat Misr,05/29/23,357.00
+fab2517d-51ed-4393-8391-2a26d26010a6,test,"```json
+{
+  ""merchant"": ""Emarat Misr-EI Rehab(2011)"",
+  ""date"": ""23/09/22"",
+  ""total"": ""380.00""
+}
+```",9.183496952056885,Emarat Misr-EI Rehab(2011),23/09/22,380.00
+064b14e1-8579-4491-bb98-82a89d119506,test,"```json
+{
+  ""merchant"": ""MEN'S CLUB"",
+  ""date"": ""4/29/2023 1:48:04 PM"",
+  ""total"": ""1065.02""
+}
+```",9.324109554290771,MEN'S CLUB,4/29/2023 1:48:04 PM,1065.02
+11cec9b8-4269-4762-bd78-e7a5131bed30,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""03-FEB-22"",
+  ""total"": ""LE 349.00""
+}
+```",8.784276008605957,LC WAIKIKI,03-FEB-22,LE 349.00
+0c22c22e-df56-4928-8f66-5e21c510c815,test,"```json
+{
+  ""merchant"": ""Emarat Misr"",
+  ""date"": ""18/02/2022"",
+  ""total"": ""L.E.111.00""
+}
+```",9.146604537963867,Emarat Misr,18/02/2022,L.E.111.00
+2b0fdcbd-90fc-4f65-9d2f-7ed0b2014b48,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""11/10/2021"",
+  ""total"": ""LE349.80""
+}
+```",8.83991003036499,GOURMET FOOD STORES,11/10/2021,LE349.80
+2f91aa62-4daa-4692-a877-f39da878b357,test,"```json
+{
+  ""merchant"": ""TIEMA RETAIL EG LC WAIKIKI WANDI CITY COTRE"",
+  ""date"": ""31-Dec-21"",
+  ""total"": ""LE 1,081.00""
+}
+```",9.635254621505737,TIEMA RETAIL EG LC WAIKIKI WANDI CITY COTRE,31-Dec-21,"LE 1,081.00"
+f6325975-aa04-42b5-9a6e-3004cd21e319,test,"```json
+{
+    ""merchant"": ""Max Orient International Trading LTD"",
+    ""date"": ""06-05-22"",
+    ""total"": ""219.300""
+}
+```",8.6177237033844,Max Orient International Trading LTD,06-05-22,219.300
+8a29bfcf-59ea-46fc-93a4-6df20ef0a836,test,"```json
+{
+  ""merchant"": ""Emarat Misr"",
+  ""date"": ""02/22/23"",
+  ""total"": ""410.00""
+}
+```",8.490361213684082,Emarat Misr,02/22/23,410.00
+25a44ce9-8a4c-4e44-9505-09afe01dd811,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""26/6/2023"",
+  ""total"": ""LE429.00""
+}
+```",8.913224458694458,GOURMET FOOD STORES,26/6/2023,LE429.00
+3c19a14e-fd2d-4c69-aa31-1e1939affed1,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""4/3/2022"",
+  ""total"": ""LE 1,291.00""
+}
+```",8.92565393447876,LC WAIKIKI,4/3/2022,"LE 1,291.00"
+8d64ff38-fa8b-479f-bbdd-2bccd92ad0b9,test,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2023-08-28"",
+  ""total"": ""75.75""
+}
+```",8.676673412322998,Abu Auf,2023-08-28,75.75
+23df1f62-899f-44ea-bab1-b32b035b7f08,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""12/7/2022"",
+  ""total"": ""LE 357.00""
+}
+```",8.884907007217407,LC WAIKIKI,12/7/2022,LE 357.00
+23636ff8-58ab-4dd4-bcf9-cdd310288302,test,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2024-01-02"",
+  ""total"": ""75.00""
+}
+```",8.561829090118408,Abu Auf,2024-01-02,75.00
+e9fba5d9-333d-4bf4-97ea-3b28518f3d4d,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""23-Sep-22"",
+  ""total"": ""LE 427.00""
+}
+```",8.767508506774902,LC WAIKIKI,23-Sep-22,LE 427.00
+ef159953-0d5a-4454-bb98-e1fa2a7f69cd,test,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2022-03-14"",
+  ""total"": ""267.60""
+}
+```",8.578241109848022,Abu Auf,2022-03-14,267.60
+e4ecc517-2764-4d70-b898-a1b662197944,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""5/15/2021"",
+  ""total"": ""LE164.00""
+}
+```",8.769317865371704,GOURMET FOOD STORES,5/15/2021,LE164.00
+018bbcff-c000-4900-89b7-04774d56d09b,test,"```json
+{
+  ""merchant"": ""CIRCLE K"",
+  ""date"": ""18/05/2022"",
+  ""total"": ""73.00 LE""
+}
+```",8.707168340682983,CIRCLE K,18/05/2022,73.00 LE
+2d082c45-2f85-4a03-a338-4082312ef3b8,test,"```json
+{
+  ""merchant"": ""Emarat Misr-EI Rehab(2011)"",
+  ""date"": ""04/06/23"",
+  ""total"": ""70.00""
+}
+```",9.110410213470459,Emarat Misr-EI Rehab(2011),04/06/23,70.00
+ec1fac4f-fa05-4c8f-a558-531f7e379209,test,"```json
+{
+  ""merchant"": ""dejavl"",
+  ""date"": ""10/09/2021"",
+  ""total"": ""498.00""
+}
+```",8.604300022125244,dejavl,10/09/2021,498.00
+220269eb-4180-4043-b4ee-10b55bb2b061,test,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2023-05-29"",
+  ""total"": ""900.00""
+}
+```",8.67397665977478,Abu Auf,2023-05-29,900.00
+8dd266ae-10bf-453f-9c16-40d4b7405c93,test,"```json
+{
+  ""merchant"": ""Emarat Misr-EI Rehab(2011)"",
+  ""date"": ""16/02/23"",
+  ""total"": ""380.00""
+}
+```",9.213301658630371,Emarat Misr-EI Rehab(2011),16/02/23,380.00
+1b9d8afb-2335-47eb-b205-99ad1deb72e6,test,"```json
+{
+    ""merchant"": ""MEN'S CLUB"",
+    ""date"": ""5/1/2022"",
+    ""total"": ""870.00""
+}
+```",8.525299549102783,MEN'S CLUB,5/1/2022,870.00
+168f30e5-6682-403a-bcc2-8426f29f3856,test,"```json
+{
+  ""merchant"": ""ACTIV ABOU ALAA"",
+  ""date"": ""04-Oct-21"",
+  ""total"": ""237.60""
+}
+```",8.563361406326294,ACTIV ABOU ALAA,04-Oct-21,237.60
+3910c367-320c-47a3-97bc-fb9400980b9c,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""06/11/2021"",
+  ""total"": ""LE482.00""
+}
+```",8.841362953186035,GOURMET FOOD STORES,06/11/2021,LE482.00
+edbe70cf-47fd-44d6-b313-61b85a00be54,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""14/7/2022"",
+  ""total"": ""LE156.85""
+}
+```",8.877342939376831,GOURMET FOOD STORES,14/7/2022,LE156.85
+9c85e036-b924-44c9-aee5-66c32bad6976,test,"```json
+{
+  ""merchant"": ""DECATHLON EGYPT"",
+  ""date"": ""21/09/21"",
+  ""total"": ""299.00""
+}
+```",8.674614429473877,DECATHLON EGYPT,21/09/21,299.00
+067a18e6-5f2a-4f9a-a029-2c37d77d2416,test,"```json
+{
+    ""merchant"": ""Z-Maadi Branch - BOX1"",
+    ""date"": ""6/5/2022"",
+    ""total"": ""455.00 EGP""
+}
+```",9.016355276107788,Z-Maadi Branch - BOX1,6/5/2022,455.00 EGP
+057aab5c-4903-45c4-9022-6f16cf040045,test,"```json
+{
+  ""merchant"": ""Emarat Misr-EI Rehab(2011)"",
+  ""date"": ""28/09/23"",
+  ""total"": ""149.00""
+}
+```",9.15959620475769,Emarat Misr-EI Rehab(2011),28/09/23,149.00
+89f65ff6-1eea-494c-be47-02a7a3cecf56,test,"```json
+{
+  ""merchant"": ""LC WAIIKI"",
+  ""date"": ""6TH OF OCTOBER"",
+  ""total"": ""LE 297.00""
+}
+```",8.51813292503357,LC WAIIKI,6TH OF OCTOBER,LE 297.00
+3cb01b54-d1d3-446d-8e7f-1e0fd82cb74d (Copy),test,"```json
+{
+  ""merchant"": ""CARINA THE ORIGINAL BODYWEAR"",
+  ""date"": ""03/11/2022"",
+  ""total"": ""179.99 L.E""
+}
+```",9.10014820098877,CARINA THE ORIGINAL BODYWEAR,03/11/2022,179.99 L.E
+09b162a6-8bbb-40aa-bdc3-d9d84ad064ee,test,"```json
+{
+  ""merchant"": ""Katameya Heights Store"",
+  ""date"": ""08/26/2023"",
+  ""total"": ""220""
+}
+```",8.634352684020996,Katameya Heights Store,08/26/2023,220
+0e3088d9-ec83-466a-acae-964fdf017d55,test,"```json
+{
+  ""merchant"": ""Emarat Misr"",
+  ""date"": ""06/25/23"",
+  ""total"": ""14.00""
+}
+```",8.589118480682373,Emarat Misr,06/25/23,14.00
+16055ef6-e5f3-413b-811b-46a0e7cc8537,test,"```json
+{
+  ""merchant"": ""LC WAIIKIKI"",
+  ""date"": ""20-Nov-21"",
+  ""total"": ""LE 998.00""
+}
+```",7.4643166065216064,LC WAIIKIKI,20-Nov-21,LE 998.00
+7d132a23-ab90-4038-8a38-1e896a02b932,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""08-May-22"",
+  ""total"": ""LE 916.00""
+}
+```",8.750972270965576,LC WAIKIKI,08-May-22,LE 916.00
+18eec048-c354-4f99-8976-a31307a99499,test,"```json
+{
+  ""merchant"": ""O's Pasta"",
+  ""date"": ""Jun 18, 2022"",
+  ""total"": ""EGP 381.000""
+}
+```",8.970175981521606,O's Pasta,"Jun 18, 2022",EGP 381.000
+df3c57fe-8831-49d8-90ba-9718ad2b446a,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""4/7/2022"",
+  ""total"": ""LE415.02""
+}
+```",8.861232995986938,GOURMET FOOD STORES,4/7/2022,LE415.02
+f86343ce-bcd7-49d8-8de2-1d0d1b9c55ca,test,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""31/1/2023"",
+  ""total"": ""LE30.00""
+}
+```",8.739587783813477,GOURMET FOOD STORES,31/1/2023,LE30.00
+1ba54b43-00de-44b3-9a7b-711497fb532b,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""14-Jan-23"",
+  ""total"": ""LE 1,196.00""
+}
+```",8.842495679855347,LC WAIKIKI,14-Jan-23,"LE 1,196.00"
+f698fd96-2e03-4301-a574-dcf2d7e3e6b1,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""6th Of October"",
+  ""total"": ""79.00""
+}
+```",8.330518960952759,LC WAIKIKI,6th Of October,79.00
+f00e545d-c006-4363-b41a-643648713bc2,test,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""06-Jun-22"",
+  ""total"": ""437.00""
+}
+```",8.62599778175354,LC WAIKIKI,06-Jun-22,437.00
+0637cf99-21f4-49f6-96f4-3403cd4c12bb,test,"```json
+{
+  ""merchant"": ""ACTIV"",
+  ""date"": ""9/9/2021"",
+  ""total"": ""179.00""
+}
+```",8.365176916122437,ACTIV,9/9/2021,179.00
+099fca36-0cb8-40b4-b703-59fc8dc7d2ab,test,"```json
+{
+  ""merchant"": ""Glitter"",
+  ""date"": ""7/14/2022"",
+  ""total"": ""200.00""
+}
+```",8.399512767791748,Glitter,7/14/2022,200.00
+59e389d2-1d5c-46d3-a462-55bb943ba0f6,test,"```json
+{
+    ""merchant"": ""LC WAIIKIKI"",
+    ""date"": ""07-Feb-22"",
+    ""total"": ""LE 478.00""
+}
+```",8.741695642471313,LC WAIIKIKI,07-Feb-22,LE 478.00
+5f979a98-8f99-44e7-83a9-f7b3ef77e286,test,"```json
+{
+  ""merchant"": ""LC WAIIKIKI"",
+  ""date"": ""6th Of October"",
+  ""total"": ""379.00""
+}
+```",8.337393522262573,LC WAIIKIKI,6th Of October,379.00
+f722a64c-46df-45b2-b301-45d16ac93fd8,test,"```json
+{
+    ""merchant"": ""LC WAIIKIKI"",
+    ""date"": ""21-Jan-22"",
+    ""total"": ""LE 249.00""
+}
+```",8.616866111755371,LC WAIIKIKI,21-Jan-22,LE 249.00

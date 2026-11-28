@@ -1,0 +1,274 @@
+file,split,raw,sec,merchant,date,total
+1d2c6178-1822-4ec9-8910-698b4c5cb1c0,val,"```json
+{
+  ""merchant"": ""Emarat Misr"",
+  ""date"": ""12/16/22"",
+  ""total"": ""42.00""
+}
+```",8.650688171386719,Emarat Misr,12/16/22,42.00
+fcc30a80-ca7d-47d8-93e1-a11fe65bd714,val,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""06-05-21"",
+  ""total"": ""347.00""
+}
+```",8.880388736724854,LC WAIKIKI,06-05-21,347.00
+23752af8-42e5-4bec-9fd0-04c4b3b9e494,val,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""2/24/2022"",
+  ""total"": ""169.00""
+}
+```",9.059822797775269,LC WAIKIKI,2/24/2022,169.00
+f94b3082-0408-4370-9734-43a2933a38a1,val,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""22-Jun-22"",
+  ""total"": ""378.00""
+}
+```",8.732424259185791,LC WAIKIKI,22-Jun-22,378.00
+1af42816-0bb3-4642-bffc-86bacfeddbfb,val,"```json
+{
+  ""merchant"": ""MEN'S CLUB"",
+  ""date"": ""5/10/2021"",
+  ""total"": ""60.00""
+}
+```",8.528683185577393,MEN'S CLUB,5/10/2021,60.00
+0fe57f4e-ba67-4c8e-8338-20e61aaf6302,val,"```json
+{
+  ""merchant"": ""dejavu"",
+  ""date"": ""25/08/2021"",
+  ""total"": ""249.00""
+}
+```",8.528631448745728,dejavu,25/08/2021,249.00
+6e06c9a7-0cb1-4662-ba81-1e2b59db212c,val,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2022-07-08"",
+  ""total"": ""54.40""
+}
+```",6.571401834487915,Abu Auf,2022-07-08,54.40
+080799ad-5bcd-44c5-822a-efbf5234a5df,val,"```json
+{
+  ""merchant"": ""SKYSHOROUK"",
+  ""date"": ""17/09/2021"",
+  ""total"": ""191.60""
+}
+```",8.672316789627075,SKYSHOROUK,17/09/2021,191.60
+1c917b9b-9e4a-49b9-8638-033cc84ce0c9,val,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""20-May-22"",
+  ""total"": ""797.00""
+}
+```",8.479032039642334,LC WAIKIKI,20-May-22,797.00
+8b2bbbde-bb94-4e30-b8bc-69af116097be,val,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2023-11-18"",
+  ""total"": ""24.00""
+}
+```",8.740369081497192,Abu Auf,2023-11-18,24.00
+7e117146-bf17-4676-9daf-0f0250281c3d,val,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2021-08-06"",
+  ""total"": ""187.00""
+}
+```",8.760366678237915,Abu Auf,2021-08-06,187.00
+08b81ec1-bc4b-4355-82a0-8077311ce467,val,"```json
+{
+  ""merchant"": ""Lulu Hypermarket, The Park Mall"",
+  ""date"": ""23.08.2023"",
+  ""total"": ""223.36""
+}
+```",9.173053979873657,"Lulu Hypermarket, The Park Mall",23.08.2023,223.36
+7f0df9d4-a5c3-4f4c-bc0a-2c0e9bf2efa3,val,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2022-10-18"",
+  ""total"": ""9.00""
+}
+```",8.707818508148193,Abu Auf,2022-10-18,9.00
+7da6db02-bab9-439f-86c0-d465ea8969b4,val,"```json
+{
+  ""merchant"": ""Emarat Misr-EI Rehab(2011)"",
+  ""date"": ""27/03/23"",
+  ""total"": ""106.00""
+}
+```",9.180919170379639,Emarat Misr-EI Rehab(2011),27/03/23,106.00
+3eb607dc-27d3-4a2b-882e-7e3011ec488f,val,"```json
+{
+  ""merchant"": ""LC Waikiki"",
+  ""date"": ""16-May-21"",
+  ""total"": ""LE 188.00""
+}
+```",8.455440521240234,LC Waikiki,16-May-21,LE 188.00
+026180b5-0ae1-4fd4-9133-9cdd226021a2,val,"```json
+{
+  ""merchant"": ""MEN'S CLUB"",
+  ""date"": ""4/19/2023"",
+  ""total"": ""380.0""
+}
+```",8.51014757156372,MEN'S CLUB,4/19/2023,380.0
+26d38ba5-15eb-4071-b2ae-77aa097866aa,val,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""23/2/2023"",
+  ""total"": ""LE48.00""
+}
+```",8.8859703540802,GOURMET FOOD STORES,23/2/2023,LE48.00
+000186ea-50d6-46bc-9253-b92612392abe,val,"```json
+{
+    ""merchant"": ""GOURMET FOOD STORES"",
+    ""date"": ""03/11/2021"",
+    ""total"": ""LE124.50""
+}
+```",8.838793754577637,GOURMET FOOD STORES,03/11/2021,LE124.50
+f31890b7-594e-45e3-bfea-ce4059edd3ae,val,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""7/11/2023"",
+  ""total"": ""418.00""
+}
+```",8.957223653793335,LC WAIKIKI,7/11/2023,418.00
+37c5f4f4-3ac2-4020-9866-ce4f2a94ef44,val,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""30/8/2023"",
+  ""total"": ""LE112.01""
+}
+```",9.049318313598633,GOURMET FOOD STORES,30/8/2023,LE112.01
+20e2bd11-8b40-4f9e-b6b7-d6f60464d5ae,val,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""31-May-22"",
+  ""total"": ""LE 149.00""
+}
+```",8.884840726852417,LC WAIKIKI,31-May-22,LE 149.00
+3cba0335-4682-49a5-a463-a090d23784a0 (Copy),val,"```json
+{
+  ""merchant"": ""American Eagle"",
+  ""date"": ""21/10/2022"",
+  ""total"": ""2200.00""
+}
+```",8.697525024414062,American Eagle,21/10/2022,2200.00
+20afa3aa-f223-4688-8bfd-d0d696b86104,val,"```json
+{
+  ""merchant"": ""CAIRO ALMAZA"",
+  ""date"": ""03/10/2021"",
+  ""total"": ""499.00""
+}
+```",8.662416219711304,CAIRO ALMAZA,03/10/2021,499.00
+02a2c756-a14b-4b8c-9851-20ca542372cc,val,"```json
+{
+  ""merchant"": ""LC Waikiki"",
+  ""date"": ""23-Feb-22"",
+  ""total"": ""1,802.00""
+}
+```",8.460317611694336,LC Waikiki,23-Feb-22,"1,802.00"
+304b67f3-e4a4-4068-a5ea-e6f5a2d749f0,val,"```json
+{
+  ""merchant"": ""Hardee's"",
+  ""date"": ""13/10/2022"",
+  ""total"": ""95.50""
+}
+```",8.540489912033081,Hardee's,13/10/2022,95.50
+5dbaefec-19a8-42ee-8d3a-3b886aac1155,val,"```json
+{
+  ""merchant"": ""TEMA RETAIL EG"",
+  ""date"": ""15-Apr-23"",
+  ""total"": ""LE 1,675.00""
+}
+```",6.910669326782227,TEMA RETAIL EG,15-Apr-23,"LE 1,675.00"
+f919333e-54ad-48e2-b461-e9aa88bf3d8a,val,"```json
+{
+    ""merchant"": ""LC WAIKIKI"",
+    ""date"": ""08-Mar-22"",
+    ""total"": ""LE 230.40""
+}
+```",8.677738189697266,LC WAIKIKI,08-Mar-22,LE 230.40
+314e2587-12a6-4b7b-acfe-7072acf9cab5,val,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""11-Jul-21"",
+  ""total"": ""447.00""
+}
+```",8.789851903915405,LC WAIKIKI,11-Jul-21,447.00
+3b1b50e0-3007-4187-8b7a-69f591b9114d,val,"```json
+{
+  ""merchant"": ""LC Waikiki"",
+  ""date"": ""05-Jul-21"",
+  ""total"": ""LE 527.00""
+}
+```",8.661035537719727,LC Waikiki,05-Jul-21,LE 527.00
+5a5c7aa6-b536-4b29-a19c-cb6640e8fcda,val,"```json
+{
+    ""merchant"": ""Lulu Hypermarket , Emerald - Twin Plaza New Cairo, Egypt"",
+    ""date"": ""18.05.2023"",
+    ""total"": ""124.35""
+}
+```",9.39634108543396,"Lulu Hypermarket , Emerald - Twin Plaza New Cairo, Egypt",18.05.2023,124.35
+08a74577-3371-45da-aa69-b3cc58cebfc9,val,"```json
+{
+    ""merchant"": ""MEN'S CLUB"",
+    ""date"": ""3/31/2023 12:40:36 PM"",
+    ""total"": ""915.01""
+}
+```",9.282238006591797,MEN'S CLUB,3/31/2023 12:40:36 PM,915.01
+132981d0-4d7b-4e8c-843d-6d4e8f560ffb,val,"```json
+{
+  ""merchant"": ""MEN'S CLUB COLLECTION"",
+  ""date"": ""2/27/2022 2:04:49 PM"",
+  ""total"": ""295.00""
+}
+```",9.233160972595215,MEN'S CLUB COLLECTION,2/27/2022 2:04:49 PM,295.00
+99f83a67-2a02-49e0-8850-6eb0f76a20f6,val,"```json
+{
+  ""merchant"": ""LC WAIIKIKI"",
+  ""date"": ""31-Jan-22"",
+  ""total"": ""467.00""
+}
+```",8.457752704620361,LC WAIIKIKI,31-Jan-22,467.00
+256c8469-2e16-4255-a6dc-8e485f35ab82,val,"```json
+{
+  ""merchant"": ""GOURMET FOOD STORES"",
+  ""date"": ""01/29/2023"",
+  ""total"": ""655""
+}
+```",8.590006351470947,GOURMET FOOD STORES,01/29/2023,655
+8a983548-37a3-41fa-a33b-858df8cb4c5d,val,"```json
+{
+  ""merchant"": ""LC WAIKIKI"",
+  ""date"": ""04-JUL-22"",
+  ""total"": ""LE 89.00""
+}
+```",8.826049089431763,LC WAIKIKI,04-JUL-22,LE 89.00
+f6b159bc-94bd-4b2f-9999-811bb986d033,val,"```json
+{
+  ""merchant"": ""Abu Auf"",
+  ""date"": ""2023-01-14"",
+  ""total"": ""215.00""
+}
+```",8.909855842590332,Abu Auf,2023-01-14,215.00
+cd688afe-db91-4a6a-80d3-b3cb2a8e2e4c,val,"```json
+{
+  ""merchant"": ""LC WAIIKIKI"",
+  ""date"": ""23-Nov-21"",
+  ""total"": ""LE 378.00""
+}
+```",8.749860763549805,LC WAIIKIKI,23-Nov-21,LE 378.00
+37cdcd6f-3f85-41d0-abb1-80ae4314a3d7,val,"```json
+{
+  ""merchant"": ""Spago"",
+  ""date"": ""20/09/2022"",
+  ""total"": ""430.00""
+}
+```",8.611301898956299,Spago,20/09/2022,430.00
+22bc73cb-ab1c-4ffb-9c47-2025c8fb5017,val,"```json
+{
+  ""merchant"": ""Deli mart"",
+  ""date"": ""27/05/2022"",
+  ""total"": ""LE. 72.00""
+}
+```",8.777761220932007,Deli mart,27/05/2022,LE. 72.00

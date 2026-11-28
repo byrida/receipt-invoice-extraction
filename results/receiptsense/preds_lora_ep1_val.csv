@@ -1,0 +1,40 @@
+file,split,raw,sec,merchant,date,total
+1d2c6178-1822-4ec9-8910-698b4c5cb1c0,val,"{""merchant"": ""Emarat Misr"", ""date"": ""12/16/22"", ""total"": ""42.00""}",8.723329544067383,Emarat Misr,12/16/22,42.00
+fcc30a80-ca7d-47d8-93e1-a11fe65bd714,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""08-May-21"", ""total"": ""LE 347.00""}",8.90255069732666,LC WAIKIKI,08-May-21,LE 347.00
+23752af8-42e5-4bec-9fd0-04c4b3b9e494,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""2/24/2022"", ""total"": ""LE 169.00""}",9.280282497406006,LC WAIKIKI,2/24/2022,LE 169.00
+f94b3082-0408-4370-9734-43a2933a38a1,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""22-Jun-22"", ""total"": ""LE 378.00""}",9.127835035324097,LC WAIKIKI,22-Jun-22,LE 378.00
+1af42816-0bb3-4642-bffc-86bacfeddbfb,val,"{""merchant"": ""MEN'S CLUB"", ""date"": ""5/10/2021"", ""total"": ""60.00""}",8.906980514526367,MEN'S CLUB,5/10/2021,60.00
+0fe57f4e-ba67-4c8e-8338-20e61aaf6302,val,"{""merchant"": ""dejavu"", ""date"": ""25/08/2021"", ""total"": ""249.00""}",8.870781183242798,dejavu,25/08/2021,249.00
+6e06c9a7-0cb1-4662-ba81-1e2b59db212c,val,"{""merchant"": ""Abu Auf"", ""date"": ""2022-07-08"", ""total"": ""54.40""}",6.944225072860718,Abu Auf,2022-07-08,54.40
+080799ad-5bcd-44c5-822a-efbf5234a5df,val,"{""merchant"": ""SKYSHOROUK"", ""date"": ""17/09/2021"", ""total"": ""191.60""}",9.109691143035889,SKYSHOROUK,17/09/2021,191.60
+1c917b9b-9e4a-49b9-8638-033cc84ce0c9,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""20-May-22"", ""total"": ""LE 797.00""}",8.960248708724976,LC WAIKIKI,20-May-22,LE 797.00
+8b2bbbde-bb94-4e30-b8bc-69af116097be,val,"{""merchant"": ""Abu Auf"", ""date"": ""2023-11-18"", ""total"": ""24.00 L.E""}",9.029860019683838,Abu Auf,2023-11-18,24.00 L.E
+7e117146-bf17-4676-9daf-0f0250281c3d,val,"{""merchant"": ""Abu Auf"", ""date"": ""2021-08-06"", ""total"": ""187.00""}",8.911043643951416,Abu Auf,2021-08-06,187.00
+08b81ec1-bc4b-4355-82a0-8077311ce467,val,"{""merchant"": ""Lulu Hypermarket"", ""date"": ""23.08.2023"", ""total"": ""223.36 EGP""}",9.262871026992798,Lulu Hypermarket,23.08.2023,223.36 EGP
+7f0df9d4-a5c3-4f4c-bc0a-2c0e9bf2efa3,val,"{""merchant"": ""Abu Auf"", ""date"": ""2022-10-18"", ""total"": ""9.00""}",8.953571319580078,Abu Auf,2022-10-18,9.00
+7da6db02-bab9-439f-86c0-d465ea8969b4,val,"{""merchant"": ""Emarat Misr-EI Rehab(2011)"", ""date"": ""27/03/23"", ""total"": ""106.00""}",9.666647672653198,Emarat Misr-EI Rehab(2011),27/03/23,106.00
+3eb607dc-27d3-4a2b-882e-7e3011ec488f,val,"{""merchant"": ""LC Waikiki"", ""date"": ""16-May-21"", ""total"": ""LE 188.00""}",8.765313386917114,LC Waikiki,16-May-21,LE 188.00
+026180b5-0ae1-4fd4-9133-9cdd226021a2,val,"{""merchant"": ""MEN'S CLUB"", ""date"": ""4/19/2023 2:01:58 PM"", ""total"": ""380.00""}",9.784659385681152,MEN'S CLUB,4/19/2023 2:01:58 PM,380.00
+26d38ba5-15eb-4071-b2ae-77aa097866aa,val,"{""merchant"": ""GOURMET FOOD STORES"", ""date"": ""23/2/2023"", ""total"": ""LE48.00""}",9.18217158317566,GOURMET FOOD STORES,23/2/2023,LE48.00
+000186ea-50d6-46bc-9253-b92612392abe,val,"{""merchant"": ""Gourmet Food Stores"", ""date"": ""03/11/2021"", ""total"": ""LE124.50""}",9.075750827789307,Gourmet Food Stores,03/11/2021,LE124.50
+f31890b7-594e-45e3-bfea-ce4059edd3ae,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""7/11/2023"", ""total"": ""LE 418.00""}",9.447826862335205,LC WAIKIKI,7/11/2023,LE 418.00
+37c5f4f4-3ac2-4020-9866-ce4f2a94ef44,val,"{""merchant"": ""GOURMET FOOD STORES"", ""date"": ""30/8/2023"", ""total"": ""LE112.01""}",9.219013214111328,GOURMET FOOD STORES,30/8/2023,LE112.01
+20e2bd11-8b40-4f9e-b6b7-d6f60464d5ae,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""31-May-22"", ""total"": ""LE 149.00""}",9.049861431121826,LC WAIKIKI,31-May-22,LE 149.00
+3cba0335-4682-49a5-a463-a090d23784a0 (Copy),val,"{""merchant"": ""American Eagle"", ""date"": ""21/10/2022"", ""total"": ""2200.00""}",8.982206583023071,American Eagle,21/10/2022,2200.00
+20afa3aa-f223-4688-8bfd-d0d696b86104,val,"{""merchant"": ""CAIRO ALMAZA"", ""date"": ""03/10/2021 4:39:39 PM"", ""total"": ""499.00""}",9.863946676254272,CAIRO ALMAZA,03/10/2021 4:39:39 PM,499.00
+02a2c756-a14b-4b8c-9851-20ca542372cc,val,"{""merchant"": ""LC Waikiki"", ""date"": ""23-Feb-22"", ""total"": ""LE 1,802.00""}",8.871973037719727,LC Waikiki,23-Feb-22,"LE 1,802.00"
+304b67f3-e4a4-4068-a5ea-e6f5a2d749f0,val,"{""merchant"": ""Hardee's"", ""date"": ""13/10/2022"", ""total"": ""95.50""}",8.840063095092773,Hardee's,13/10/2022,95.50
+5dbaefec-19a8-42ee-8d3a-3b886aac1155,val,"{""merchant"": ""TEMA RETAIL EG"", ""date"": ""15-Apr-23"", ""total"": ""LE 1,675.00""}",7.354326963424683,TEMA RETAIL EG,15-Apr-23,"LE 1,675.00"
+f919333e-54ad-48e2-b461-e9aa88bf3d8a,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""08-Mar-22"", ""total"": ""LE 230.40""}",9.036709547042847,LC WAIKIKI,08-Mar-22,LE 230.40
+314e2587-12a6-4b7b-acfe-7072acf9cab5,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""11-Jul-21"", ""total"": ""LE 447.00""}",9.20944333076477,LC WAIKIKI,11-Jul-21,LE 447.00
+3b1b50e0-3007-4187-8b7a-69f591b9114d,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""05-Jul-21"", ""total"": ""LE 527.00""}",9.092781066894531,LC WAIKIKI,05-Jul-21,LE 527.00
+5a5c7aa6-b536-4b29-a19c-cb6640e8fcda,val,"{""merchant"": ""Lulu Hypermarket"", ""date"": ""18.05.2023"", ""total"": ""124.35""}",9.032800436019897,Lulu Hypermarket,18.05.2023,124.35
+08a74577-3371-45da-aa69-b3cc58cebfc9,val,"{""merchant"": ""MEN'S CLUB"", ""date"": ""3/31/2023 12:40:36 PM"", ""total"": ""915.01""}",9.83558964729309,MEN'S CLUB,3/31/2023 12:40:36 PM,915.01
+132981d0-4d7b-4e8c-843d-6d4e8f560ffb,val,"{""merchant"": ""MEN'S CLUB"", ""date"": ""2/27/2022 2:04:49 PM"", ""total"": ""295.00""}",9.632890701293945,MEN'S CLUB,2/27/2022 2:04:49 PM,295.00
+99f83a67-2a02-49e0-8850-6eb0f76a20f6,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""31-Jan-22"", ""total"": ""LE 467.00""}",8.940245866775513,LC WAIKIKI,31-Jan-22,LE 467.00
+256c8469-2e16-4255-a6dc-8e485f35ab82,val,"{""merchant"": ""Gourmet Food Stores"", ""date"": ""01/29/2023"", ""total"": ""655.000""}",9.059772729873657,Gourmet Food Stores,01/29/2023,655.000
+8a983548-37a3-41fa-a33b-858df8cb4c5d,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""04-Jul-22"", ""total"": ""LE 89.00""}",9.073014736175537,LC WAIKIKI,04-Jul-22,LE 89.00
+f6b159bc-94bd-4b2f-9999-811bb986d033,val,"{""merchant"": ""Abu Auf"", ""date"": ""2023-01-14"", ""total"": ""215.00""}",9.112186670303345,Abu Auf,2023-01-14,215.00
+cd688afe-db91-4a6a-80d3-b3cb2a8e2e4c,val,"{""merchant"": ""LC WAIKIKI"", ""date"": ""23-Nov-21"", ""total"": ""LE 378.00""}",8.929347276687622,LC WAIKIKI,23-Nov-21,LE 378.00
+37cdcd6f-3f85-41d0-abb1-80ae4314a3d7,val,"{""merchant"": ""Spago"", ""date"": ""20/09/2022"", ""total"": ""430.00""}",8.841987133026123,Spago,20/09/2022,430.00
+22bc73cb-ab1c-4ffb-9c47-2025c8fb5017,val,"{""merchant"": ""Deli mart"", ""date"": ""27/05/2022"", ""total"": ""LE. 72.00""}",9.04984974861145,Deli mart,27/05/2022,LE. 72.00

@@ -1,0 +1,19 @@
+# Main notebook (Kaggle, Python 3.13, 2x Tesla T4). Versions printed in the run:
+transformers==5.24.1
+peft==0.22.0
+torch
+accelerate
+bitsandbytes
+easyocr
+qwen-vl-utils
+huggingface_hub
+scikit-learn
+scipy
+pandas
+numpy
+pillow
+opencv-python
+matplotlib
+# PaddleOCR was run in a separate Python 3.11 environment (see notebook cells 53-54):
+# paddlepaddle==3.0.0
+# paddleocr==3.0.0

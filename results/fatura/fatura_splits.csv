@@ -1,0 +1,441 @@
+file,tpl,merchant,date,total,group,split
+Template1_Instance184,1,,Invoice Date: 14-Apr-2021,TOTAL : 228.17 $,seen,train
+Template1_Instance111,1,,Date: 22-May-2009,TOTAL : 641.71 USD,seen,train
+Template1_Instance125,1,,Invoice Date: 18-Jul-2016,TOTAL : 644.88 USD,seen,train
+Template1_Instance61,1,,Invoice Date: 25-Sep-2021,TOTAL : 606.06 USD,seen,train
+Template1_Instance34,1,,Invoice Date: 19-Nov-2010,TOTAL : 535.80 USD,seen,train
+Template1_Instance22,1,,Invoice Date: 14-Nov-1999,TOTAL : 931.09 USD,seen,train
+Template1_Instance160,1,,Invoice Date: 01-Dec-1993,TOTAL : 254.50 $,seen,seen_test
+Template1_Instance72,1,,Date: 27-Dec-1997,TOTAL : 413.55 USD,seen,seen_test
+Template1_Instance76,1,,Invoice Date: 02-Dec-2011,TOTAL : 403.03 USD,seen,dev
+Template2_Instance184,2,"Barnes, Garcia and Martin",Invoice Date: 03-Mar-2014,TOTAL : 396.07 $,unseen,unseen_test
+Template2_Instance111,2,"Barnes, Garcia and Martin",Date: 02-Jul-2008,TOTAL : 160.46 $,unseen,unseen_test
+Template2_Instance125,2,"Barnes, Garcia and Martin",Invoice Date: 04-Oct-2010,TOTAL : 362.01 $,unseen,unseen_test
+Template2_Instance61,2,"Barnes, Garcia and Martin",Invoice Date: 14-Apr-2021,TOTAL : 1377.03 USD,unseen,unseen_test
+Template2_Instance34,2,"Barnes, Garcia and Martin",Date: 30-Jul-1994,TOTAL : 648.55 $,unseen,unseen_test
+Template2_Instance22,2,"Barnes, Garcia and Martin",Date: 06-Nov-2011,TOTAL : 638.03 USD,unseen,unseen_test
+Template2_Instance160,2,"Barnes, Garcia and Martin",Invoice Date: 03-Jun-2011,TOTAL : 699.22 EUR,unseen,unseen_test
+Template2_Instance72,2,"Barnes, Garcia and Martin",Invoice Date: 13-Oct-2019,TOTAL : 244.25 $,unseen,unseen_test
+Template3_Instance184,3,"Kirk, Murphy and Daniels",Invoice Date: 30-Aug-2015,TOTAL : 548.64 EUR,seen,train
+Template3_Instance111,3,"Kirk, Murphy and Daniels",Invoice Date: 16-Sep-2008,TOTAL : 33.58 EUR,seen,train
+Template3_Instance125,3,"Kirk, Murphy and Daniels",Invoice Date: 31-Aug-2018,TOTAL : 187.31 USD,seen,train
+Template3_Instance61,3,"Kirk, Murphy and Daniels",Invoice Date: 28-Feb-2007,TOTAL : 706.20 USD,seen,train
+Template3_Instance34,3,"Kirk, Murphy and Daniels",Invoice Date: 26-Jul-2012,TOTAL : 883.72 USD,seen,train
+Template3_Instance22,3,"Kirk, Murphy and Daniels",Date: 08-Aug-2003,TOTAL : 308.56 EUR,seen,train
+Template3_Instance160,3,"Kirk, Murphy and Daniels",Date: 18-Jan-2020,TOTAL : 709.51 $,seen,seen_test
+Template3_Instance72,3,"Kirk, Murphy and Daniels",Date: 05-Jan-2005,TOTAL : 1050.91 EUR,seen,seen_test
+Template3_Instance76,3,"Kirk, Murphy and Daniels",Invoice Date: 04-Aug-2007,TOTAL : 127.75 $,seen,dev
+Template4_Instance184,4,Huff-Bryan,Date: 10-Aug-1998,TOTAL : 411.83 USD,unseen,unseen_test
+Template4_Instance111,4,Huff-Bryan,Invoice Date: 08-Apr-1999,TOTAL : 441.91 EUR,unseen,unseen_test
+Template4_Instance125,4,Huff-Bryan,Date: 15-Nov-2008,TOTAL : 300.78 $,unseen,unseen_test
+Template4_Instance61,4,Huff-Bryan,Date: 09-Apr-2000,TOTAL : 137.55 EUR,unseen,unseen_test
+Template4_Instance34,4,Huff-Bryan,Date: 08-Jan-2000,TOTAL : 775.22 $,unseen,unseen_test
+Template4_Instance22,4,Huff-Bryan,Invoice Date: 27-Dec-2022,TOTAL : 804.34 $,unseen,unseen_test
+Template4_Instance160,4,Huff-Bryan,Invoice Date: 01-Dec-1994,TOTAL : 1669.41 $,unseen,unseen_test
+Template4_Instance72,4,Huff-Bryan,Invoice Date: 25-Jul-2001,TOTAL : 971.87 $,unseen,unseen_test
+Template5_Instance184,5,Bailey Group,Date: 16-Mar-1993,BALANCE DUE : 501.58 $,seen,train
+Template5_Instance111,5,Bailey Group,Invoice Date: 27-Dec-2019,BALANCE DUE : 421.21 EUR,seen,train
+Template5_Instance125,5,Bailey Group,Invoice Date: 30-Dec-2001,BALANCE DUE : 232.24 EUR,seen,train
+Template5_Instance61,5,Bailey Group,Date: 15-Oct-2014,BALANCE DUE : 328.11 $,seen,train
+Template5_Instance34,5,Bailey Group,Invoice Date: 24-Oct-1994,BALANCE DUE : 101.36 EUR,seen,train
+Template5_Instance22,5,Bailey Group,Invoice Date: 09-Oct-2002,BALANCE DUE : 398.24 $,seen,train
+Template5_Instance160,5,Bailey Group,Invoice Date: 08-May-1997,BALANCE DUE : 625.12 EUR,seen,seen_test
+Template5_Instance72,5,Bailey Group,Date: 24-Feb-2012,BALANCE DUE : 466.54 USD,seen,seen_test
+Template5_Instance76,5,Bailey Group,Invoice Date: 06-Nov-2006,BALANCE DUE : 621.51 EUR,seen,dev
+Template6_Instance184,6,"Phillips, Thomas and Malone",Invoice Date: 17-Sep-2014,TOTAL : 700.06 EUR,seen,train
+Template6_Instance111,6,"Phillips, Thomas and Malone",Date: 06-Apr-1994,TOTAL : 438.07 USD,seen,train
+Template6_Instance125,6,"Phillips, Thomas and Malone",Invoice Date: 10-Oct-2010,TOTAL : 915.77 USD,seen,train
+Template6_Instance61,6,"Phillips, Thomas and Malone",Invoice Date: 15-Oct-2014,TOTAL : 578.44 EUR,seen,train
+Template6_Instance34,6,"Phillips, Thomas and Malone",Date: 05-Dec-2001,TOTAL : 207.81 $,seen,train
+Template6_Instance22,6,"Phillips, Thomas and Malone",Date: 10-Dec-2017,TOTAL : 458.18 $,seen,train
+Template6_Instance160,6,"Phillips, Thomas and Malone",Date: 28-Sep-2018,TOTAL : 443.56 EUR,seen,seen_test
+Template6_Instance72,6,"Phillips, Thomas and Malone",Invoice Date: 14-Jun-2003,TOTAL : 53.57 $,seen,seen_test
+Template6_Instance76,6,"Phillips, Thomas and Malone",Date: 21-Mar-2002,TOTAL : 930.48 EUR,seen,dev
+Template7_Instance184,7,White and Sons,Date: 06-Sep-2007,TOTAL : 36.64 EUR,unseen,unseen_test
+Template7_Instance111,7,White and Sons,Date: 10-May-1995,TOTAL : 700.15 EUR,unseen,unseen_test
+Template7_Instance125,7,White and Sons,Date: 28-May-2021,TOTAL : 1238.12 EUR,unseen,unseen_test
+Template7_Instance61,7,White and Sons,Date: 02-Feb-1998,TOTAL : 304.36 EUR,unseen,unseen_test
+Template7_Instance34,7,White and Sons,Date: 31-Dec-2022,TOTAL : 1205.76 USD,unseen,unseen_test
+Template7_Instance22,7,White and Sons,Invoice Date: 02-Sep-2014,TOTAL : 379.24 $,unseen,unseen_test
+Template7_Instance160,7,White and Sons,Date: 23-Mar-1999,TOTAL : 809.72 USD,unseen,unseen_test
+Template7_Instance72,7,White and Sons,Invoice Date: 30-Jun-2006,TOTAL : 291.85 USD,unseen,unseen_test
+Template8_Instance184,8,"Graham, Carrillo and Stark",Date: 11-Jul-1993,TOTAL : 365.20 USD,seen,train
+Template8_Instance111,8,"Graham, Carrillo and Stark",Invoice Date: 03-May-2012,TOTAL : 322.97 USD,seen,train
+Template8_Instance125,8,"Graham, Carrillo and Stark",Invoice Date: 21-Jun-1993,TOTAL : 929.99 EUR,seen,train
+Template8_Instance61,8,"Graham, Carrillo and Stark",Invoice Date: 02-Oct-2019,TOTAL : 167.56 EUR,seen,train
+Template8_Instance34,8,"Graham, Carrillo and Stark",Invoice Date: 30-Jan-2015,TOTAL : 170.45 $,seen,train
+Template8_Instance22,8,"Graham, Carrillo and Stark",Invoice Date: 16-May-2007,TOTAL : 649.82 USD,seen,train
+Template8_Instance160,8,"Graham, Carrillo and Stark",Date: 26-Mar-2018,TOTAL : 1120.04 $,seen,seen_test
+Template8_Instance72,8,"Graham, Carrillo and Stark",Invoice Date: 04-Aug-2018,TOTAL : 378.32 EUR,seen,seen_test
+Template8_Instance76,8,"Graham, Carrillo and Stark",Date: 15-May-2017,TOTAL : 975.85 EUR,seen,dev
+Template9_Instance184,9,"Navarro, Ford and Bryan",Date: 25-Jun-2001,TOTAL : 530.81 USD,seen,train
+Template9_Instance111,9,"Navarro, Ford and Bryan",Date: 18-Feb-1994,TOTAL : 247.26 EUR,seen,train
+Template9_Instance125,9,"Navarro, Ford and Bryan",Invoice Date: 21-Jan-2010,TOTAL : 547.38 EUR,seen,train
+Template9_Instance61,9,"Navarro, Ford and Bryan",Date: 30-Aug-1995,TOTAL : 519.26 USD,seen,train
+Template9_Instance34,9,"Navarro, Ford and Bryan",Invoice Date: 20-Sep-2021,TOTAL : 1567.41 $,seen,train
+Template9_Instance22,9,"Navarro, Ford and Bryan",Invoice Date: 06-Oct-2016,TOTAL : 1456.93 USD,seen,train
+Template9_Instance160,9,"Navarro, Ford and Bryan",Invoice Date: 17-Jul-2018,TOTAL : 901.10 USD,seen,seen_test
+Template9_Instance72,9,"Navarro, Ford and Bryan",Invoice Date: 06-Mar-2007,TOTAL : 770.73 $,seen,seen_test
+Template9_Instance76,9,"Navarro, Ford and Bryan",Invoice Date: 30-Sep-2002,TOTAL : 346.43 EUR,seen,dev
+Template10_Instance184,10,Mclean-Cochran,Date: 21-Jan-2011,TOTAL : 797.36 USD,unseen,unseen_test
+Template10_Instance111,10,Mclean-Cochran,Invoice Date: 04-May-1997,TOTAL : 1301.29 USD,unseen,unseen_test
+Template10_Instance125,10,Mclean-Cochran,Date: 03-Jan-2020,TOTAL : 887.82 EUR,unseen,unseen_test
+Template10_Instance61,10,Mclean-Cochran,Date: 13-Oct-1998,TOTAL : 813.17 $,unseen,unseen_test
+Template10_Instance34,10,Mclean-Cochran,Date: 20-Jul-2022,TOTAL : 1086.77 USD,unseen,unseen_test
+Template10_Instance22,10,Mclean-Cochran,Date: 30-Jul-2014,TOTAL : 141.40 $,unseen,unseen_test
+Template10_Instance160,10,Mclean-Cochran,Invoice Date: 02-Jun-1995,TOTAL : 718.49 $,unseen,unseen_test
+Template10_Instance72,10,Mclean-Cochran,Date: 19-Aug-1995,TOTAL : 1948.13 $,unseen,unseen_test
+Template11_Instance184,11,,Invoice Date: 16-Sep-2006,TOTAL : 357.32 $,seen,train
+Template11_Instance111,11,,Invoice Date: 23-Jan-2004,TOTAL : 972.18 USD,seen,train
+Template11_Instance125,11,,Date: 05-Nov-1993,TOTAL : 135.70 USD,seen,train
+Template11_Instance61,11,,Invoice Date: 19-May-2020,TOTAL : 921.29 $,seen,train
+Template11_Instance34,11,,Date: 25-Oct-2015,TOTAL : 721.20 EUR,seen,train
+Template11_Instance22,11,,Date: 16-Mar-2016,TOTAL : 511.53 EUR,seen,train
+Template11_Instance160,11,,Invoice Date: 22-Apr-2008,TOTAL : 552.34 EUR,seen,seen_test
+Template11_Instance72,11,,Date: 25-Jul-1999,TOTAL : 535.50 USD,seen,seen_test
+Template11_Instance76,11,,Date: 23-Jun-2011,TOTAL : 303.32 $,seen,dev
+Template12_Instance184,12,Richardson-Davis,Date: 22-Feb-2018,TOTAL : 1092.46 USD,unseen,unseen_test
+Template12_Instance111,12,Richardson-Davis,Date: 22-Sep-2001,TOTAL : 105.47 USD,unseen,unseen_test
+Template12_Instance125,12,Richardson-Davis,Date: 21-Oct-2005,TOTAL : 993.38 $,unseen,unseen_test
+Template12_Instance61,12,Richardson-Davis,Date: 19-Aug-2014,TOTAL : 1210.51 EUR,unseen,unseen_test
+Template12_Instance34,12,Richardson-Davis,Invoice Date: 01-Feb-1995,TOTAL : 528.03 $,unseen,unseen_test
+Template12_Instance22,12,Richardson-Davis,Date: 21-Aug-2007,TOTAL : 499.05 USD,unseen,unseen_test
+Template12_Instance160,12,Richardson-Davis,Date: 05-Mar-1997,TOTAL : 1020.67 EUR,unseen,unseen_test
+Template12_Instance72,12,Richardson-Davis,Date: 06-Oct-2011,TOTAL : 107.03 $,unseen,unseen_test
+Template13_Instance184,13,Fernandez PLC,Invoice Date: 26-Nov-2014,TOTAL : 763.61 $,seen,train
+Template13_Instance111,13,Fernandez PLC,Date: 31-Jan-2022,TOTAL : 1011.13 USD,seen,train
+Template13_Instance125,13,Fernandez PLC,Invoice Date: 24-Apr-2007,TOTAL : 289.43 EUR,seen,train
+Template13_Instance61,13,Fernandez PLC,Invoice Date: 29-Jan-2009,TOTAL : 291.08 EUR,seen,train
+Template13_Instance34,13,Fernandez PLC,Invoice Date: 03-Nov-2010,TOTAL : 499.76 EUR,seen,train
+Template13_Instance22,13,Fernandez PLC,Invoice Date: 21-Apr-2022,TOTAL : 517.35 $,seen,train
+Template13_Instance160,13,Fernandez PLC,Date: 09-Nov-1995,TOTAL : 316.04 USD,seen,seen_test
+Template13_Instance72,13,Fernandez PLC,Invoice Date: 03-Sep-2020,TOTAL : 555.49 EUR,seen,seen_test
+Template13_Instance76,13,Fernandez PLC,Invoice Date: 30-Sep-2009,TOTAL : 617.64 $,seen,dev
+Template14_Instance184,14,Faulkner LLC,Invoice Date: 21-Nov-1994,TOTAL : 404.95 EUR,seen,train
+Template14_Instance111,14,Faulkner LLC,Invoice Date: 23-Nov-2019,TOTAL : 1032.06 EUR,seen,train
+Template14_Instance125,14,Faulkner LLC,Date: 01-Feb-2011,TOTAL : 211.94 EUR,seen,train
+Template14_Instance61,14,Faulkner LLC,Date: 04-Mar-2010,TOTAL : 536.98 USD,seen,train
+Template14_Instance34,14,Faulkner LLC,Invoice Date: 01-Apr-2011,TOTAL : 328.50 $,seen,train
+Template14_Instance22,14,Faulkner LLC,Date: 18-Mar-2020,TOTAL : 935.09 $,seen,train
+Template14_Instance160,14,Faulkner LLC,Invoice Date: 25-Jul-2014,TOTAL : 1185.60 EUR,seen,seen_test
+Template14_Instance72,14,Faulkner LLC,Date: 15-Sep-2014,TOTAL : 869.11 $,seen,seen_test
+Template14_Instance76,14,Faulkner LLC,Date: 20-Apr-2017,TOTAL : 371.89 USD,seen,dev
+Template15_Instance184,15,,Invoice Date: 07-Sep-2021,,seen,train
+Template15_Instance111,15,,Date: 10-Dec-1998,,seen,train
+Template15_Instance125,15,,Invoice Date: 12-Nov-2010,,seen,train
+Template15_Instance61,15,,Invoice Date: 29-Jan-2019,,seen,train
+Template15_Instance34,15,,Date: 02-Sep-2006,,seen,train
+Template15_Instance22,15,,Date: 12-Jun-2011,,seen,train
+Template15_Instance160,15,,Date: 22-Oct-2003,,seen,seen_test
+Template15_Instance72,15,,Invoice Date: 19-Aug-2014,,seen,seen_test
+Template15_Instance76,15,,Date: 29-Nov-1999,,seen,dev
+Template16_Instance184,16,Woods-Gibbs,Invoice Date: 30-Nov-2004,TOTAL : 1148.38 $,seen,train
+Template16_Instance111,16,Woods-Gibbs,Invoice Date: 29-Jan-1997,TOTAL : 1114.75 EUR,seen,train
+Template16_Instance125,16,Woods-Gibbs,Date: 18-Dec-1997,TOTAL : 367.84 USD,seen,train
+Template16_Instance61,16,Woods-Gibbs,Date: 17-Apr-2005,TOTAL : 1025.97 USD,seen,train
+Template16_Instance34,16,Woods-Gibbs,Invoice Date: 20-Mar-2005,TOTAL : 1259.93 $,seen,train
+Template16_Instance22,16,Woods-Gibbs,Date: 24-Oct-2016,TOTAL : 866.00 $,seen,train
+Template16_Instance160,16,Woods-Gibbs,Invoice Date: 06-Sep-2010,TOTAL : 595.53 EUR,seen,seen_test
+Template16_Instance72,16,Woods-Gibbs,Invoice Date: 13-May-2016,TOTAL : 364.35 EUR,seen,seen_test
+Template16_Instance76,16,Woods-Gibbs,Date: 02-Aug-2014,TOTAL : 552.74 EUR,seen,dev
+Template17_Instance184,17,"Berg, Ward and Wright",Invoice Date: 10-Sep-2008,TOTAL : 284.80 $,seen,train
+Template17_Instance111,17,"Berg, Ward and Wright",Invoice Date: 08-Feb-2020,TOTAL : 293.80 EUR,seen,train
+Template17_Instance125,17,"Berg, Ward and Wright",Date: 05-Aug-2022,TOTAL : 474.61 USD,seen,train
+Template17_Instance61,17,"Berg, Ward and Wright",Invoice Date: 25-Jun-2004,TOTAL : 986.96 USD,seen,train
+Template17_Instance34,17,"Berg, Ward and Wright",Date: 09-May-1993,TOTAL : 159.65 $,seen,train
+Template17_Instance22,17,"Berg, Ward and Wright",Invoice Date: 01-Nov-2003,TOTAL : 186.17 USD,seen,train
+Template17_Instance160,17,"Berg, Ward and Wright",Invoice Date: 31-Jan-2000,TOTAL : 339.92 $,seen,seen_test
+Template17_Instance72,17,"Berg, Ward and Wright",Date: 06-Aug-1994,TOTAL : 422.32 $,seen,seen_test
+Template17_Instance76,17,"Berg, Ward and Wright",Invoice Date: 24-Jun-2019,TOTAL : 421.67 EUR,seen,dev
+Template18_Instance184,18,"Montgomery, Harrison and Vaughan",Invoice Date: 07-Jan-2016,TOTAL : 253.73 $,seen,train
+Template18_Instance111,18,"Montgomery, Harrison and Vaughan",Invoice Date: 25-Nov-2017,TOTAL : 230.15 USD,seen,train
+Template18_Instance125,18,"Montgomery, Harrison and Vaughan",Invoice Date: 19-Oct-2004,TOTAL : 789.72 USD,seen,train
+Template18_Instance61,18,"Montgomery, Harrison and Vaughan",Date: 09-Jul-2005,TOTAL : 1162.20 $,seen,train
+Template18_Instance34,18,"Montgomery, Harrison and Vaughan",Date: 23-Sep-2000,TOTAL : 157.68 USD,seen,train
+Template18_Instance22,18,"Montgomery, Harrison and Vaughan",Invoice Date: 10-Apr-2013,TOTAL : 423.60 USD,seen,train
+Template18_Instance160,18,"Montgomery, Harrison and Vaughan",Date: 27-Dec-1996,TOTAL : 821.11 EUR,seen,seen_test
+Template18_Instance72,18,"Montgomery, Harrison and Vaughan",Invoice Date: 05-Aug-2002,TOTAL : 371.12 $,seen,seen_test
+Template18_Instance76,18,"Montgomery, Harrison and Vaughan",Invoice Date: 31-Aug-2003,TOTAL : 346.06 USD,seen,dev
+Template19_Instance184,19,Yoder LLC,Invoice Date: 14-Aug-1994,,seen,train
+Template19_Instance111,19,Yoder LLC,Invoice Date: 19-May-2016,,seen,train
+Template19_Instance125,19,Yoder LLC,Invoice Date: 29-Nov-1994,,seen,train
+Template19_Instance61,19,Yoder LLC,Invoice Date: 28-Mar-2014,,seen,train
+Template19_Instance34,19,Yoder LLC,Invoice Date: 19-Apr-2014,,seen,train
+Template19_Instance22,19,Yoder LLC,Invoice Date: 03-May-1998,,seen,train
+Template19_Instance160,19,Yoder LLC,Date: 30-Nov-1997,,seen,seen_test
+Template19_Instance72,19,Yoder LLC,Date: 10-May-2006,,seen,seen_test
+Template19_Instance76,19,Yoder LLC,Invoice Date: 07-May-2020,,seen,dev
+Template20_Instance184,20,"Foster, Wells and Martin",,TOTAL : 229.86 $,seen,train
+Template20_Instance111,20,"Foster, Wells and Martin",,TOTAL : 820.12 EUR,seen,train
+Template20_Instance125,20,"Foster, Wells and Martin",,TOTAL : 259.98 EUR,seen,train
+Template20_Instance61,20,"Foster, Wells and Martin",,TOTAL : 553.46 $,seen,train
+Template20_Instance34,20,"Foster, Wells and Martin",,TOTAL : 438.23 USD,seen,train
+Template20_Instance22,20,"Foster, Wells and Martin",,TOTAL : 1267.29 EUR,seen,train
+Template20_Instance160,20,"Foster, Wells and Martin",,TOTAL : 691.58 EUR,seen,seen_test
+Template20_Instance72,20,"Foster, Wells and Martin",,TOTAL : 1059.47 EUR,seen,seen_test
+Template20_Instance76,20,"Foster, Wells and Martin",,TOTAL : 1157.63 USD,seen,dev
+Template21_Instance184,21,Murphy-Gallegos,Date: 18-Jun-1999,TOTAL : 527.41 EUR,seen,train
+Template21_Instance111,21,Murphy-Gallegos,Invoice Date: 07-Aug-2019,TOTAL : 808.71 USD,seen,train
+Template21_Instance125,21,Murphy-Gallegos,Invoice Date: 16-Jul-2008,TOTAL : 1428.67 USD,seen,train
+Template21_Instance61,21,Murphy-Gallegos,Invoice Date: 09-Feb-2013,TOTAL : 581.79 EUR,seen,train
+Template21_Instance34,21,Murphy-Gallegos,Date: 27-Mar-2010,TOTAL : 845.80 EUR,seen,train
+Template21_Instance22,21,Murphy-Gallegos,Date: 18-Jul-2022,TOTAL : 548.15 $,seen,train
+Template21_Instance160,21,Murphy-Gallegos,Invoice Date: 20-Oct-2015,TOTAL : 899.81 EUR,seen,seen_test
+Template21_Instance72,21,Murphy-Gallegos,Date: 11-Dec-2007,TOTAL : 668.76 EUR,seen,seen_test
+Template21_Instance76,21,Murphy-Gallegos,Invoice Date: 22-Nov-1996,TOTAL : 606.07 USD,seen,dev
+Template22_Instance184,22,,Invoice Date: 05-Jan-1999,TOTAL : 632.25 USD,seen,train
+Template22_Instance111,22,,Invoice Date: 05-Jun-2014,TOTAL : 667.38 $,seen,train
+Template22_Instance125,22,,Invoice Date: 25-Jun-2010,TOTAL : 785.38 $,seen,train
+Template22_Instance61,22,,Invoice Date: 22-May-2012,TOTAL : 1083.21 $,seen,train
+Template22_Instance34,22,,Invoice Date: 14-Dec-2010,TOTAL : 731.50 EUR,seen,train
+Template22_Instance22,22,,Date: 26-Jan-2013,TOTAL : 1039.69 EUR,seen,train
+Template22_Instance160,22,,Invoice Date: 19-Sep-1995,TOTAL : 398.22 EUR,seen,seen_test
+Template22_Instance72,22,,Date: 21-Oct-2009,TOTAL : 1034.01 USD,seen,seen_test
+Template22_Instance76,22,,Invoice Date: 08-Feb-2018,TOTAL : 1715.39 USD,seen,dev
+Template23_Instance184,23,"King, Richards and Roy",Date: 20-Jan-2013,TOTAL : 1053.76 EUR,seen,train
+Template23_Instance111,23,"King, Richards and Roy",Date: 08-Oct-1999,TOTAL : 855.79 USD,seen,train
+Template23_Instance125,23,"King, Richards and Roy",Date: 15-Mar-2018,TOTAL : 1056.20 EUR,seen,train
+Template23_Instance61,23,"King, Richards and Roy",Invoice Date: 25-Feb-2004,TOTAL : 1288.52 EUR,seen,train
+Template23_Instance34,23,"King, Richards and Roy",Invoice Date: 03-Mar-1993,TOTAL : 976.77 $,seen,train
+Template23_Instance22,23,"King, Richards and Roy",Date: 20-Feb-2011,TOTAL : 568.20 USD,seen,train
+Template23_Instance160,23,"King, Richards and Roy",Date: 04-Apr-2019,TOTAL : 400.40 EUR,seen,seen_test
+Template23_Instance72,23,"King, Richards and Roy",Invoice Date: 03-Mar-2007,TOTAL : 455.88 $,seen,seen_test
+Template23_Instance76,23,"King, Richards and Roy",Invoice Date: 21-Mar-2020,TOTAL : 367.25 EUR,seen,dev
+Template24_Instance184,24,Patel-Reid,Invoice Date: 29-Nov-2013,,seen,train
+Template24_Instance111,24,Patel-Reid,Invoice Date: 28-Jul-2009,,seen,train
+Template24_Instance125,24,Patel-Reid,Date: 24-Jun-2005,,seen,train
+Template24_Instance61,24,Patel-Reid,Date: 18-Jun-2000,,seen,train
+Template24_Instance34,24,Patel-Reid,Invoice Date: 14-Jan-2007,,seen,train
+Template24_Instance22,24,Patel-Reid,Date: 20-Jan-2021,,seen,train
+Template24_Instance160,24,Patel-Reid,Invoice Date: 20-Dec-2015,,seen,seen_test
+Template24_Instance72,24,Patel-Reid,Date: 03-Aug-1997,,seen,seen_test
+Template24_Instance76,24,Patel-Reid,Invoice Date: 20-Jun-2014,,seen,dev
+Template25_Instance184,25,Kelly-Moss,Date: 09-Oct-2003,TOTAL : 728.83 USD,unseen,unseen_test
+Template25_Instance111,25,Kelly-Moss,Invoice Date: 28-Jan-1998,TOTAL : 380.92 $,unseen,unseen_test
+Template25_Instance125,25,Kelly-Moss,Date: 06-Dec-2020,TOTAL : 774.97 USD,unseen,unseen_test
+Template25_Instance61,25,Kelly-Moss,Date: 05-Nov-1994,TOTAL : 390.73 EUR,unseen,unseen_test
+Template25_Instance34,25,Kelly-Moss,Invoice Date: 11-Feb-2020,TOTAL : 735.27 USD,unseen,unseen_test
+Template25_Instance22,25,Kelly-Moss,Date: 29-Nov-2022,TOTAL : 228.04 USD,unseen,unseen_test
+Template25_Instance160,25,Kelly-Moss,Date: 25-Sep-1995,TOTAL : 772.96 EUR,unseen,unseen_test
+Template25_Instance72,25,Kelly-Moss,Date: 01-Jun-2022,TOTAL : 359.51 USD,unseen,unseen_test
+Template26_Instance184,26,Jensen Group,Date: 15-Dec-2022,,seen,train
+Template26_Instance111,26,Jensen Group,Invoice Date: 20-Dec-2008,,seen,train
+Template26_Instance125,26,Jensen Group,Invoice Date: 05-Apr-2003,,seen,train
+Template26_Instance61,26,Jensen Group,Invoice Date: 06-Jul-2010,,seen,train
+Template26_Instance34,26,Jensen Group,Date: 20-Jul-2007,,seen,train
+Template26_Instance22,26,Jensen Group,Date: 11-Jan-2010,,seen,train
+Template26_Instance160,26,Jensen Group,Date: 29-May-2019,,seen,seen_test
+Template26_Instance72,26,Jensen Group,Invoice Date: 16-Jan-2009,,seen,seen_test
+Template26_Instance76,26,Jensen Group,Invoice Date: 12-Sep-2005,,seen,dev
+Template27_Instance184,27,,Date: 22-Apr-2008,,seen,train
+Template27_Instance111,27,,Date: 07-Sep-2010,,seen,train
+Template27_Instance125,27,,Date: 18-Jul-2022,,seen,train
+Template27_Instance61,27,,Invoice Date: 28-Nov-2018,,seen,train
+Template27_Instance34,27,,Invoice Date: 07-Aug-2013,,seen,train
+Template27_Instance22,27,,Date: 08-Jan-2011,,seen,train
+Template27_Instance160,27,,Date: 08-Dec-2016,,seen,seen_test
+Template27_Instance72,27,,Invoice Date: 04-Jul-2012,,seen,seen_test
+Template27_Instance76,27,,Date: 08-Oct-2013,,seen,dev
+Template28_Instance184,28,,Invoice Date: 30-Oct-2006,TOTAL : 881.03 $,seen,train
+Template28_Instance111,28,,Invoice Date: 07-Oct-2004,TOTAL : 423.70 USD,seen,train
+Template28_Instance125,28,,Date: 02-Jun-2014,TOTAL : 737.32 $,seen,train
+Template28_Instance61,28,,Date: 10-Nov-2014,TOTAL : 1335.70 EUR,seen,train
+Template28_Instance34,28,,Date: 07-Jul-2003,TOTAL : 609.54 USD,seen,train
+Template28_Instance22,28,,Invoice Date: 04-Aug-2015,TOTAL : 613.75 EUR,seen,train
+Template28_Instance160,28,,Date: 21-Oct-2012,TOTAL : 403.53 $,seen,seen_test
+Template28_Instance72,28,,Invoice Date: 15-Nov-2012,TOTAL : 264.84 EUR,seen,seen_test
+Template28_Instance76,28,,Invoice Date: 05-Oct-2007,TOTAL : 386.00 USD,seen,dev
+Template29_Instance184,29,,Date: 17-Apr-2022,TOTAL : 356.88 USD,seen,train
+Template29_Instance111,29,,Invoice Date: 17-Jul-2000,TOTAL : 1379.72 $,seen,train
+Template29_Instance125,29,,Invoice Date: 25-Jan-2009,TOTAL : 370.21 USD,seen,train
+Template29_Instance61,29,,Invoice Date: 03-Jul-2021,TOTAL : 239.72 USD,seen,train
+Template29_Instance34,29,,Invoice Date: 07-Aug-2008,TOTAL : 830.14 EUR,seen,train
+Template29_Instance22,29,,Invoice Date: 27-Apr-2019,TOTAL : 1118.73 EUR,seen,train
+Template29_Instance160,29,,Date: 07-Oct-2004,TOTAL : 1106.84 EUR,seen,seen_test
+Template29_Instance72,29,,Date: 12-Jun-2011,TOTAL : 477.72 $,seen,seen_test
+Template29_Instance76,29,,Invoice Date: 27-Oct-2011,TOTAL : 649.43 EUR,seen,dev
+Template30_Instance184,30,,Date: 09-Jun-2006,,seen,train
+Template30_Instance111,30,,Invoice Date: 17-Dec-2012,,seen,train
+Template30_Instance125,30,,Date: 26-Apr-2009,,seen,train
+Template30_Instance61,30,,Invoice Date: 09-Dec-2003,,seen,train
+Template30_Instance34,30,,Date: 18-Jul-2013,,seen,train
+Template30_Instance22,30,,Date: 22-Jan-2003,,seen,train
+Template30_Instance160,30,,Invoice Date: 11-Jan-2003,,seen,seen_test
+Template30_Instance72,30,,Invoice Date: 24-Jul-2008,,seen,seen_test
+Template30_Instance76,30,,Date: 28-Aug-2010,,seen,dev
+Template31_Instance184,31,,Invoice Date: 04-Oct-1999,TOTAL : 95.61 EUR,seen,train
+Template31_Instance111,31,,Date: 24-Mar-2006,TOTAL : 1541.02 USD,seen,train
+Template31_Instance125,31,,Invoice Date: 18-Nov-2001,TOTAL : 563.70 $,seen,train
+Template31_Instance61,31,,Date: 05-Nov-1993,TOTAL : 995.50 $,seen,train
+Template31_Instance34,31,,Invoice Date: 06-Apr-2017,TOTAL : 604.61 EUR,seen,train
+Template31_Instance22,31,,Invoice Date: 20-Jan-1999,TOTAL : 406.98 $,seen,train
+Template31_Instance160,31,,Invoice Date: 19-Nov-1994,TOTAL : 456.52 USD,seen,seen_test
+Template31_Instance72,31,,Invoice Date: 25-May-2010,TOTAL : 1212.62 EUR,seen,seen_test
+Template31_Instance76,31,,Invoice Date: 03-Jul-1998,TOTAL : 758.11 $,seen,dev
+Template32_Instance184,32,Miller Inc,Invoice Date: 04-Nov-2017,TOTAL : 313.26 EUR,unseen,unseen_test
+Template32_Instance111,32,Miller Inc,Date: 20-Mar-2008,TOTAL : 232.02 USD,unseen,unseen_test
+Template32_Instance125,32,Miller Inc,Date: 13-Feb-2022,TOTAL : 604.07 EUR,unseen,unseen_test
+Template32_Instance61,32,Miller Inc,Invoice Date: 12-Sep-2008,TOTAL : 780.46 EUR,unseen,unseen_test
+Template32_Instance34,32,Miller Inc,Date: 18-Jun-2014,TOTAL : 554.80 $,unseen,unseen_test
+Template32_Instance22,32,Miller Inc,Invoice Date: 21-Apr-2011,TOTAL : 421.70 USD,unseen,unseen_test
+Template32_Instance160,32,Miller Inc,Date: 09-Jan-2022,TOTAL : 230.56 $,unseen,unseen_test
+Template32_Instance72,32,Miller Inc,Invoice Date: 13-Aug-2011,TOTAL : 371.56 EUR,unseen,unseen_test
+Template33_Instance184,33,"Duran, Morgan and Lopez",Invoice Date: 10-Aug-2012,BALANCE DUE : 704.39 USD,seen,train
+Template33_Instance111,33,"Duran, Morgan and Lopez",Date: 28-Apr-2001,BALANCE DUE : 552.79 USD,seen,train
+Template33_Instance125,33,"Duran, Morgan and Lopez",Date: 16-Dec-1995,BALANCE DUE : 759.20 USD,seen,train
+Template33_Instance61,33,"Duran, Morgan and Lopez",Invoice Date: 20-May-2005,BALANCE DUE : 708.34 EUR,seen,train
+Template33_Instance34,33,"Duran, Morgan and Lopez",Date: 04-Feb-2004,BALANCE DUE : 197.19 $,seen,train
+Template33_Instance22,33,"Duran, Morgan and Lopez",Date: 22-Nov-2008,BALANCE DUE : 432.98 EUR,seen,train
+Template33_Instance160,33,"Duran, Morgan and Lopez",Date: 10-Nov-1998,BALANCE DUE : 424.57 EUR,seen,seen_test
+Template33_Instance72,33,"Duran, Morgan and Lopez",Invoice Date: 07-May-2012,BALANCE DUE : 1370.92 EUR,seen,seen_test
+Template33_Instance76,33,"Duran, Morgan and Lopez",Invoice Date: 04-Feb-1996,BALANCE DUE : 642.91 $,seen,dev
+Template34_Instance184,34,,Date: 20-Aug-1996,TOTAL : 458.84 EUR,seen,train
+Template34_Instance111,34,,Date: 08-Jul-2022,TOTAL : 729.77 EUR,seen,train
+Template34_Instance125,34,,Date: 12-Mar-2018,TOTAL : 149.13 EUR,seen,train
+Template34_Instance61,34,,Date: 11-Aug-2015,TOTAL : 110.58 USD,seen,train
+Template34_Instance34,34,,Date: 18-Oct-1999,TOTAL : 287.49 USD,seen,train
+Template34_Instance22,34,,Invoice Date: 06-Aug-2004,TOTAL : 316.65 EUR,seen,train
+Template34_Instance160,34,,Date: 07-Jul-1993,TOTAL : 340.52 USD,seen,seen_test
+Template34_Instance72,34,,Invoice Date: 24-Aug-2010,TOTAL : 614.48 EUR,seen,seen_test
+Template34_Instance76,34,,Date: 21-Oct-1993,TOTAL : 349.04 EUR,seen,dev
+Template35_Instance184,35,,Date: 11-Mar-2003,TOTAL : 981.83 EUR,seen,train
+Template35_Instance111,35,,Date: 25-Aug-2010,TOTAL : 1044.01 $,seen,train
+Template35_Instance125,35,,Date: 25-May-2013,TOTAL : 855.24 $,seen,train
+Template35_Instance61,35,,Invoice Date: 17-Jul-2009,TOTAL : 911.54 USD,seen,train
+Template35_Instance34,35,,Invoice Date: 31-Mar-2008,TOTAL : 645.14 EUR,seen,train
+Template35_Instance22,35,,Invoice Date: 05-Jun-2006,TOTAL : 954.33 EUR,seen,train
+Template35_Instance160,35,,Date: 26-Mar-2014,TOTAL : 437.90 $,seen,seen_test
+Template35_Instance72,35,,Date: 18-Oct-1996,TOTAL : 1622.28 EUR,seen,seen_test
+Template35_Instance76,35,,Date: 17-Aug-1993,TOTAL : 789.66 $,seen,dev
+Template36_Instance184,36,,Invoice Date: 22-Feb-2006,,seen,train
+Template36_Instance111,36,,Invoice Date: 18-Jul-1993,,seen,train
+Template36_Instance125,36,,Invoice Date: 30-Jul-2005,,seen,train
+Template36_Instance61,36,,Invoice Date: 21-Sep-2012,,seen,train
+Template36_Instance34,36,,Date: 09-May-2004,,seen,train
+Template36_Instance22,36,,Invoice Date: 19-Mar-2005,,seen,train
+Template36_Instance160,36,,Invoice Date: 18-Feb-1998,,seen,seen_test
+Template36_Instance72,36,,Date: 14-Apr-1995,,seen,seen_test
+Template36_Instance76,36,,Invoice Date: 16-Feb-1995,,seen,dev
+Template37_Instance184,37,,Invoice Date: 23-Nov-1997,,seen,train
+Template37_Instance111,37,,Invoice Date: 26-Mar-1993,,seen,train
+Template37_Instance125,37,,Date: 01-Jul-2005,,seen,train
+Template37_Instance61,37,,Invoice Date: 30-Oct-1998,,seen,train
+Template37_Instance34,37,,Date: 21-Sep-2012,,seen,train
+Template37_Instance22,37,,Date: 29-Dec-2014,,seen,train
+Template37_Instance160,37,,Invoice Date: 21-Apr-2015,,seen,seen_test
+Template37_Instance72,37,,Date: 30-Sep-2003,,seen,seen_test
+Template37_Instance76,37,,Invoice Date: 17-Jul-1996,,seen,dev
+Template38_Instance184,38,,Invoice Date: 20-Mar-1999,BALANCE DUE : 422.90 $,seen,train
+Template38_Instance111,38,,Invoice Date: 06-Jan-2011,BALANCE DUE : 279.38 EUR,seen,train
+Template38_Instance125,38,,Invoice Date: 29-Nov-2016,BALANCE DUE : 722.80 $,seen,train
+Template38_Instance61,38,,Invoice Date: 20-May-2003,BALANCE DUE : 465.71 EUR,seen,train
+Template38_Instance34,38,,Invoice Date: 26-Nov-2005,BALANCE DUE : 525.86 $,seen,train
+Template38_Instance22,38,,Invoice Date: 01-Aug-1997,BALANCE DUE : 400.96 $,seen,train
+Template38_Instance160,38,,Invoice Date: 23-Aug-2003,BALANCE DUE : 1232.67 USD,seen,seen_test
+Template38_Instance72,38,,Invoice Date: 15-Mar-2000,BALANCE DUE : 65.52 USD,seen,seen_test
+Template38_Instance76,38,,Date: 11-Mar-2008,BALANCE DUE : 456.58 USD,seen,dev
+Template39_Instance184,39,,Date: 02-Aug-2020,,unseen,unseen_test
+Template39_Instance111,39,,Invoice Date: 20-Sep-2010,,unseen,unseen_test
+Template39_Instance125,39,,Date: 24-May-2016,,unseen,unseen_test
+Template39_Instance61,39,,Date: 03-Sep-2005,,unseen,unseen_test
+Template39_Instance34,39,,Date: 13-Nov-2010,,unseen,unseen_test
+Template39_Instance22,39,,Invoice Date: 25-Mar-2001,,unseen,unseen_test
+Template39_Instance160,39,,Date: 19-Dec-2004,,unseen,unseen_test
+Template39_Instance72,39,,Invoice Date: 18-Apr-2021,,unseen,unseen_test
+Template40_Instance184,40,"Parker, Phillips and Thomas",Invoice Date: 10-Nov-2007,TOTAL : 383.38 EUR,seen,train
+Template40_Instance111,40,"Parker, Phillips and Thomas",Invoice Date: 21-Feb-2014,TOTAL : 512.22 EUR,seen,train
+Template40_Instance125,40,"Parker, Phillips and Thomas",Date: 16-Aug-1993,TOTAL : 1073.37 USD,seen,train
+Template40_Instance61,40,"Parker, Phillips and Thomas",Invoice Date: 18-Jan-2021,TOTAL : 637.30 $,seen,train
+Template40_Instance34,40,"Parker, Phillips and Thomas",Date: 01-Jan-2009,TOTAL : 779.72 USD,seen,train
+Template40_Instance22,40,"Parker, Phillips and Thomas",Date: 20-Nov-2012,TOTAL : 480.28 $,seen,train
+Template40_Instance160,40,"Parker, Phillips and Thomas",Invoice Date: 11-Jul-2008,TOTAL : 1195.10 EUR,seen,seen_test
+Template40_Instance72,40,"Parker, Phillips and Thomas",Invoice Date: 20-Mar-2008,TOTAL : 619.66 $,seen,seen_test
+Template40_Instance76,40,"Parker, Phillips and Thomas",Invoice Date: 05-Jun-2005,TOTAL : 735.63 USD,seen,dev
+Template41_Instance184,41,Buchanan and Sons,Date: 25-Oct-2004,TOTAL : 638.59 $,seen,train
+Template41_Instance111,41,Buchanan and Sons,Date: 25-Feb-2010,TOTAL : 874.18 EUR,seen,train
+Template41_Instance125,41,Buchanan and Sons,Invoice Date: 26-Apr-2019,TOTAL : 1109.10 $,seen,train
+Template41_Instance61,41,Buchanan and Sons,Date: 06-Feb-2015,TOTAL : 1324.08 EUR,seen,train
+Template41_Instance34,41,Buchanan and Sons,Date: 08-Oct-2006,TOTAL : 703.55 USD,seen,train
+Template41_Instance22,41,Buchanan and Sons,Invoice Date: 07-Mar-2020,TOTAL : 1493.78 USD,seen,train
+Template41_Instance160,41,Buchanan and Sons,Invoice Date: 15-Jan-2004,TOTAL : 372.73 $,seen,seen_test
+Template41_Instance72,41,Buchanan and Sons,Date: 17-May-2006,TOTAL : 1028.46 EUR,seen,seen_test
+Template41_Instance76,41,Buchanan and Sons,Date: 29-Mar-2011,TOTAL : 135.93 USD,seen,dev
+Template42_Instance184,42,White-Owens,Date: 12-Apr-2020,,seen,train
+Template42_Instance111,42,White-Owens,Invoice Date: 15-Feb-2016,,seen,train
+Template42_Instance125,42,White-Owens,Invoice Date: 01-Mar-1995,,seen,train
+Template42_Instance61,42,White-Owens,Invoice Date: 26-May-2000,,seen,train
+Template42_Instance34,42,White-Owens,Date: 26-May-2004,,seen,train
+Template42_Instance22,42,White-Owens,Invoice Date: 17-Jun-1995,,seen,train
+Template42_Instance160,42,White-Owens,Date: 29-Aug-2000,,seen,seen_test
+Template42_Instance72,42,White-Owens,Date: 22-Sep-2019,,seen,seen_test
+Template42_Instance76,42,White-Owens,Invoice Date: 20-Jun-2018,,seen,dev
+Template43_Instance184,43,,Invoice Date: 18-Apr-1994,TOTAL : 736.17 $,seen,train
+Template43_Instance111,43,,Invoice Date: 13-Feb-2008,TOTAL : 552.58 $,seen,train
+Template43_Instance125,43,,Date: 29-Sep-1997,TOTAL : 143.73 EUR,seen,train
+Template43_Instance61,43,,Date: 10-Jan-2005,TOTAL : 926.56 USD,seen,train
+Template43_Instance34,43,,Invoice Date: 11-Mar-1993,TOTAL : 772.83 $,seen,train
+Template43_Instance22,43,,Date: 13-Oct-2011,TOTAL : 459.76 $,seen,train
+Template43_Instance160,43,,Invoice Date: 25-Jul-1993,TOTAL : 1171.62 EUR,seen,seen_test
+Template43_Instance72,43,,Date: 03-Jul-1999,TOTAL : 406.52 USD,seen,seen_test
+Template43_Instance76,43,,Invoice Date: 12-Jan-2007,TOTAL : 238.64 USD,seen,dev
+Template44_Instance184,44,"Knight, Huffman and Moore",Invoice Date: 16-Dec-2022,TOTAL : 444.92 $,seen,train
+Template44_Instance111,44,"Knight, Huffman and Moore",Invoice Date: 18-Oct-1999,TOTAL : 158.93 USD,seen,train
+Template44_Instance125,44,"Knight, Huffman and Moore",Invoice Date: 17-Nov-1995,TOTAL : 576.42 $,seen,train
+Template44_Instance61,44,"Knight, Huffman and Moore",Invoice Date: 29-Apr-1998,TOTAL : 483.95 EUR,seen,train
+Template44_Instance34,44,"Knight, Huffman and Moore",Date: 05-Apr-2002,TOTAL : 70.62 EUR,seen,train
+Template44_Instance22,44,"Knight, Huffman and Moore",Invoice Date: 18-Sep-2021,TOTAL : 907.01 EUR,seen,train
+Template44_Instance160,44,"Knight, Huffman and Moore",Invoice Date: 17-Jun-1994,TOTAL : 564.99 USD,seen,seen_test
+Template44_Instance72,44,"Knight, Huffman and Moore",Invoice Date: 16-Aug-2010,TOTAL : 214.53 USD,seen,seen_test
+Template44_Instance76,44,"Knight, Huffman and Moore",Invoice Date: 19-Mar-2013,TOTAL : 176.52 $,seen,dev
+Template45_Instance184,45,"Patton, Ortiz and Moore",Invoice Date: 20-Dec-2005,TOTAL : 1010.02 $,seen,train
+Template45_Instance111,45,"Patton, Ortiz and Moore",Date: 08-Jun-2006,TOTAL : 496.50 USD,seen,train
+Template45_Instance125,45,"Patton, Ortiz and Moore",Date: 20-Nov-1993,TOTAL : 258.68 $,seen,train
+Template45_Instance61,45,"Patton, Ortiz and Moore",Date: 04-Nov-2015,TOTAL : 540.37 $,seen,train
+Template45_Instance34,45,"Patton, Ortiz and Moore",Date: 04-Jul-2022,TOTAL : 1250.98 EUR,seen,train
+Template45_Instance22,45,"Patton, Ortiz and Moore",Invoice Date: 28-Feb-2022,TOTAL : 87.75 $,seen,train
+Template45_Instance160,45,"Patton, Ortiz and Moore",Invoice Date: 16-May-2022,TOTAL : 600.38 USD,seen,seen_test
+Template45_Instance72,45,"Patton, Ortiz and Moore",Invoice Date: 21-Mar-2022,TOTAL : 515.72 $,seen,seen_test
+Template45_Instance76,45,"Patton, Ortiz and Moore",Date: 25-Feb-2016,TOTAL : 336.24 $,seen,dev
+Template46_Instance184,46,Morton-Leach,Date: 25-Sep-1996,TOTAL : 426.38 EUR,seen,train
+Template46_Instance111,46,Morton-Leach,Date: 12-Apr-2010,TOTAL : 877.97 EUR,seen,train
+Template46_Instance125,46,Morton-Leach,Date: 21-Jul-2004,TOTAL : 946.05 $,seen,train
+Template46_Instance61,46,Morton-Leach,Invoice Date: 03-May-2004,TOTAL : 618.04 USD,seen,train
+Template46_Instance34,46,Morton-Leach,Invoice Date: 16-Apr-2005,TOTAL : 815.30 $,seen,train
+Template46_Instance22,46,Morton-Leach,Date: 29-Mar-1999,TOTAL : 523.17 EUR,seen,train
+Template46_Instance160,46,Morton-Leach,Date: 05-Nov-2007,TOTAL : 1049.11 EUR,seen,seen_test
+Template46_Instance72,46,Morton-Leach,Invoice Date: 08-Dec-1999,TOTAL : 489.78 EUR,seen,seen_test
+Template46_Instance76,46,Morton-Leach,Invoice Date: 24-Jul-2006,TOTAL : 638.96 USD,seen,dev
+Template47_Instance184,47,"Rogers, Olson and Sanders",Date: 14-Aug-1997,TOTAL : 256.27 $,seen,train
+Template47_Instance111,47,"Rogers, Olson and Sanders",Invoice Date: 31-Dec-2007,TOTAL : 606.16 $,seen,train
+Template47_Instance125,47,"Rogers, Olson and Sanders",Invoice Date: 26-Nov-2003,TOTAL : 908.96 EUR,seen,train
+Template47_Instance61,47,"Rogers, Olson and Sanders",Date: 18-May-2020,TOTAL : 685.46 USD,seen,train
+Template47_Instance34,47,"Rogers, Olson and Sanders",Invoice Date: 03-Sep-2004,TOTAL : 333.13 $,seen,train
+Template47_Instance22,47,"Rogers, Olson and Sanders",Date: 26-Dec-1998,TOTAL : 556.75 $,seen,train
+Template47_Instance160,47,"Rogers, Olson and Sanders",Date: 17-Sep-2002,TOTAL : 357.68 USD,seen,seen_test
+Template47_Instance72,47,"Rogers, Olson and Sanders",Invoice Date: 08-Apr-2018,TOTAL : 514.04 EUR,seen,seen_test
+Template47_Instance76,47,"Rogers, Olson and Sanders",Date: 29-Nov-2022,TOTAL : 1169.50 USD,seen,dev
+Template48_Instance184,48,Brooks LLC,Date: 28-Jan-1999,BALANCE DUE : 356.59 USD,seen,train
+Template48_Instance111,48,Brooks LLC,Date: 27-Jun-2018,BALANCE DUE : 309.03 $,seen,train
+Template48_Instance125,48,Brooks LLC,Invoice Date: 07-Feb-2015,BALANCE DUE : 623.48 $,seen,train
+Template48_Instance61,48,Brooks LLC,Date: 21-Oct-2002,BALANCE DUE : 668.66 USD,seen,train
+Template48_Instance34,48,Brooks LLC,Invoice Date: 17-Feb-2017,BALANCE DUE : 254.53 EUR,seen,train
+Template48_Instance22,48,Brooks LLC,Invoice Date: 15-Jun-1993,BALANCE DUE : 394.46 USD,seen,train
+Template48_Instance160,48,Brooks LLC,Invoice Date: 11-Oct-1996,BALANCE DUE : 528.96 $,seen,seen_test
+Template48_Instance72,48,Brooks LLC,Date: 21-May-2003,BALANCE DUE : 491.44 $,seen,seen_test
+Template48_Instance76,48,Brooks LLC,Invoice Date: 21-Jul-2016,BALANCE DUE : 777.63 $,seen,dev
+Template49_Instance184,49,Robinson-Carson,Date: 10-Feb-2013,BALANCE DUE : 477.87 $,unseen,unseen_test
+Template49_Instance111,49,Robinson-Carson,Date: 03-Mar-2009,BALANCE DUE : 1098.16 USD,unseen,unseen_test
+Template49_Instance125,49,Robinson-Carson,Invoice Date: 05-Dec-2017,BALANCE DUE : 391.07 $,unseen,unseen_test
+Template49_Instance61,49,Robinson-Carson,Date: 22-Jan-1999,BALANCE DUE : 302.60 $,unseen,unseen_test
+Template49_Instance34,49,Robinson-Carson,Invoice Date: 05-Jan-2009,BALANCE DUE : 514.12 USD,unseen,unseen_test
+Template49_Instance22,49,Robinson-Carson,Date: 18-Dec-2016,BALANCE DUE : 374.19 EUR,unseen,unseen_test
+Template49_Instance160,49,Robinson-Carson,Date: 08-Sep-2022,BALANCE DUE : 644.92 USD,unseen,unseen_test
+Template49_Instance72,49,Robinson-Carson,Date: 30-Oct-2004,BALANCE DUE : 44.35 USD,unseen,unseen_test
+Template50_Instance184,50,Stein-Fernandez,Invoice Date: 22-Aug-1999,TOTAL : 120.56 $,unseen,unseen_test
+Template50_Instance111,50,Stein-Fernandez,Date: 27-Mar-2017,TOTAL : 223.79 $,unseen,unseen_test
+Template50_Instance125,50,Stein-Fernandez,Invoice Date: 25-Apr-2002,TOTAL : 459.39 EUR,unseen,unseen_test
+Template50_Instance61,50,Stein-Fernandez,Date: 02-Feb-2015,TOTAL : 415.56 USD,unseen,unseen_test
+Template50_Instance34,50,Stein-Fernandez,Date: 11-Dec-1998,TOTAL : 223.41 USD,unseen,unseen_test
+Template50_Instance22,50,Stein-Fernandez,Invoice Date: 13-Oct-2009,TOTAL : 504.65 USD,unseen,unseen_test
+Template50_Instance160,50,Stein-Fernandez,Date: 12-Dec-2016,TOTAL : 818.85 EUR,unseen,unseen_test
+Template50_Instance72,50,Stein-Fernandez,Date: 28-Jul-1996,TOTAL : 597.09 USD,unseen,unseen_test
